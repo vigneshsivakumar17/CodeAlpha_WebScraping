@@ -1,0 +1,2874 @@
+List Type,Item
+ul,Main page
+ul,Contents
+ul,Current events
+ul,Random article
+ul,About Wikipedia
+ul,Contact us
+ul,Help
+ul,Learn to edit
+ul,Community portal
+ul,Recent changes
+ul,Upload file
+ul,Special pages
+ul,Donate
+ul,Create account
+ul,Log in
+ul,Donate
+ul,Create account
+ul,Log in
+ul,(Top)
+ul,1 Goals Toggle Goals subsection 1.1 Reasoning and problem-solving 1.2 Knowledge representation 1.3 Planning and decision-making 1.4 Learning 1.5 Natural language processing 1.6 Perception 1.7 Social intelligence 1.8 General intelligence
+ul,2 Techniques Toggle Techniques subsection 2.1 Search and optimisation 2.1.1 State space search 2.1.2 Local search 2.2 Logic 2.3 Probabilistic methods for uncertain reasoning 2.4 Classifiers and statistical learning methods 2.5 Artificial neural networks 2.5.1 Deep learning 2.5.2 GPTs and LLMs 2.6 Hardware and software
+ul,3 Applications Toggle Applications subsection 3.1 AI-assisted software development 3.2 Chatbots 3.3 Health and medicine 3.4 Gaming 3.5 Mathematics 3.6 Finance 3.7 Military 3.8 Generative AI 3.9 Agents 3.10 Web search 3.11 Sexuality 3.12 Other industry-specific tasks
+ul,4 Ethics Toggle Ethics subsection 4.1 Risks and harm 4.1.1 Privacy and copyright 4.1.2 Dominance by tech giants 4.1.3 Power needs and environmental impacts 4.1.4 Misinformation 4.1.5 Algorithmic bias and fairness 4.1.6 Lack of transparency 4.1.7 Bad actors 4.1.7.1 Authoritarian governance 4.1.8 Technological unemployment 4.1.9 Substitution for human–human interaction 4.1.10 Weaponised AI 4.1.11 Existential risk 4.2 Ethical machines and alignment 4.3 Open source 4.4 Ethical frameworks
+ul,5 Regulation Toggle Regulation subsection 5.1 Attitudes towards AI
+ul,6 History
+ul,"7 Philosophy Toggle Philosophy subsection 7.1 Defining artificial intelligence 7.1.1 AI system definitions 7.2 Evaluating approaches to AI 7.2.1 Symbolic AI and its limits 7.2.2 Neat vs. scruffy 7.2.3 Soft vs. hard computing 7.2.4 Narrow vs. general AI 7.3 Machine consciousness, sentience, and mind 7.3.1 Consciousness 7.3.2 Computationalism and functionalism 7.3.3 AI welfare and rights"
+ul,8 Future Toggle Future subsection 8.1 Superintelligence and the singularity 8.2 Transhumanism
+ul,9 In fiction
+ul,10 See also
+ul,11 Explanatory notes
+ul,12 Notes
+ul,13 References Toggle References subsection 13.1 Textbooks 13.2 History of AI 13.3 Other sources
+ul,14 External links
+ul,1.1 Reasoning and problem-solving
+ul,1.2 Knowledge representation
+ul,1.3 Planning and decision-making
+ul,1.4 Learning
+ul,1.5 Natural language processing
+ul,1.6 Perception
+ul,1.7 Social intelligence
+ul,1.8 General intelligence
+ul,2.1 Search and optimisation 2.1.1 State space search 2.1.2 Local search
+ul,2.2 Logic
+ul,2.3 Probabilistic methods for uncertain reasoning
+ul,2.4 Classifiers and statistical learning methods
+ul,2.5 Artificial neural networks 2.5.1 Deep learning 2.5.2 GPTs and LLMs
+ul,2.6 Hardware and software
+ul,2.1.1 State space search
+ul,2.1.2 Local search
+ul,2.5.1 Deep learning
+ul,2.5.2 GPTs and LLMs
+ul,3.1 AI-assisted software development
+ul,3.2 Chatbots
+ul,3.3 Health and medicine
+ul,3.4 Gaming
+ul,3.5 Mathematics
+ul,3.6 Finance
+ul,3.7 Military
+ul,3.8 Generative AI
+ul,3.9 Agents
+ul,3.10 Web search
+ul,3.11 Sexuality
+ul,3.12 Other industry-specific tasks
+ul,4.1 Risks and harm 4.1.1 Privacy and copyright 4.1.2 Dominance by tech giants 4.1.3 Power needs and environmental impacts 4.1.4 Misinformation 4.1.5 Algorithmic bias and fairness 4.1.6 Lack of transparency 4.1.7 Bad actors 4.1.7.1 Authoritarian governance 4.1.8 Technological unemployment 4.1.9 Substitution for human–human interaction 4.1.10 Weaponised AI 4.1.11 Existential risk
+ul,4.2 Ethical machines and alignment
+ul,4.3 Open source
+ul,4.4 Ethical frameworks
+ul,4.1.1 Privacy and copyright
+ul,4.1.2 Dominance by tech giants
+ul,4.1.3 Power needs and environmental impacts
+ul,4.1.4 Misinformation
+ul,4.1.5 Algorithmic bias and fairness
+ul,4.1.6 Lack of transparency
+ul,4.1.7 Bad actors 4.1.7.1 Authoritarian governance
+ul,4.1.8 Technological unemployment
+ul,4.1.9 Substitution for human–human interaction
+ul,4.1.10 Weaponised AI
+ul,4.1.11 Existential risk
+ul,4.1.7.1 Authoritarian governance
+ul,5.1 Attitudes towards AI
+ul,7.1 Defining artificial intelligence 7.1.1 AI system definitions
+ul,7.2 Evaluating approaches to AI 7.2.1 Symbolic AI and its limits 7.2.2 Neat vs. scruffy 7.2.3 Soft vs. hard computing 7.2.4 Narrow vs. general AI
+ul,"7.3 Machine consciousness, sentience, and mind 7.3.1 Consciousness 7.3.2 Computationalism and functionalism 7.3.3 AI welfare and rights"
+ul,7.1.1 AI system definitions
+ul,7.2.1 Symbolic AI and its limits
+ul,7.2.2 Neat vs. scruffy
+ul,7.2.3 Soft vs. hard computing
+ul,7.2.4 Narrow vs. general AI
+ul,7.3.1 Consciousness
+ul,7.3.2 Computationalism and functionalism
+ul,7.3.3 AI welfare and rights
+ul,8.1 Superintelligence and the singularity
+ul,8.2 Transhumanism
+ul,13.1 Textbooks
+ul,13.2 History of AI
+ul,13.3 Other sources
+ul,Afrikaans
+ul,Alemannisch
+ul,አማርኛ
+ul,Aragonés
+ul,अंगिका
+ul,العربية
+ul,الدارجة
+ul,مصرى
+ul,অসমীয়া
+ul,Asturianu
+ul,Azərbaycanca
+ul,تۆرکجه
+ul,Башҡортса
+ul,Boarisch
+ul,Žemaitėška
+ul,Bikol Central
+ul,Беларуская (тарашкевіца)
+ul,Беларуская
+ul,Betawi
+ul,Български
+ul,भोजपुरी
+ul,ပအိုဝ်ႏဘာႏသာႏ
+ul,বাংলা
+ul,བོད་ཡིག
+ul,Brezhoneg
+ul,Bosanski
+ul,Буряад
+ul,Català
+ul,Нохчийн
+ul,Cebuano
+ul,کوردی
+ul,Qırımtatarca
+ul,Čeština
+ul,Kaszëbsczi
+ul,Чӑвашла
+ul,Cymraeg
+ul,Dansk
+ul,Deutsch
+ul,Zazaki
+ul,Kadazandusun
+ul,Ελληνικά
+ul,Esperanto
+ul,Español
+ul,Eesti
+ul,Euskara
+ul,Estremeñu
+ul,فارسی
+ul,Suomi
+ul,Võro
+ul,Føroyskt
+ul,Fɔ̀ngbè
+ul,Français
+ul,Nordfriisk
+ul,Furlan
+ul,Frysk
+ul,Gaeilge
+ul,贛語
+ul,Kriyòl gwiyannen
+ul,Gàidhlig
+ul,Galego
+ul,Avañe'ẽ
+ul,गोंयची कोंकणी / Gõychi Konknni
+ul,ગુજરાતી
+ul,Gaelg
+ul,עברית
+ul,हिन्दी
+ul,Fiji Hindi
+ul,Hrvatski
+ul,Kreyòl ayisyen
+ul,Magyar
+ul,Հայերեն
+ul,Արեւմտահայերէն
+ul,Interlingua
+ul,Jaku Iban
+ul,Bahasa Indonesia
+ul,Interlingue
+ul,Igbo
+ul,Ilokano
+ul,Ido
+ul,Íslenska
+ul,Medžuslovjansky
+ul,Italiano
+ul,日本語
+ul,Patois
+ul,La .lojban.
+ul,Jawa
+ul,ქართული
+ul,Qaraqalpaqsha
+ul,Taqbaylit
+ul,Gĩkũyũ
+ul,Қазақша
+ul,ភាសាខ្មែរ
+ul,ಕನ್ನಡ
+ul,한국어
+ul,کٲشُر
+ul,Ripoarisch
+ul,Kurdî
+ul,Кыргызча
+ul,Latina
+ul,Lëtzebuergesch
+ul,Limburgs
+ul,Ligure
+ul,Lombard
+ul,ລາວ
+ul,Lietuvių
+ul,Latviešu
+ul,Madhurâ
+ul,Malagasy
+ul,Minangkabau
+ul,Македонски
+ul,മലയാളം
+ul,Монгол
+ul,ဘာသာမန်
+ul,मराठी
+ul,Bahasa Melayu
+ul,Malti
+ul,မြန်မာဘာသာ
+ul,مازِرونی
+ul,Nedersaksies
+ul,Plattdüütsch
+ul,नेपाली
+ul,नेपाल भाषा
+ul,Nederlands
+ul,Norsk nynorsk
+ul,Norsk bokmål
+ul,Sesotho sa Leboa
+ul,Occitan
+ul,ଓଡ଼ିଆ
+ul,ਪੰਜਾਬੀ
+ul,Picard
+ul,Polski
+ul,Piemontèis
+ul,پنجابی
+ul,پښتو
+ul,Português
+ul,Runa Simi
+ul,ရခိုင်
+ul,Română
+ul,Руски
+ul,Русский
+ul,Русиньскый
+ul,संस्कृतम्
+ul,Саха тыла
+ul,Sicilianu
+ul,Scots
+ul,سنڌي
+ul,Sängö
+ul,Srpskohrvatski / српскохрватски
+ul,සිංහල
+ul,Simple English
+ul,Slovenčina
+ul,Slovenščina
+ul,Shqip
+ul,Српски / srpski
+ul,Sunda
+ul,Svenska
+ul,Kiswahili
+ul,ꠍꠤꠟꠐꠤ
+ul,தமிழ்
+ul,తెలుగు
+ul,Тоҷикӣ
+ul,ไทย
+ul,Türkmençe
+ul,Tagalog
+ul,Toki pona
+ul,Türkçe
+ul,Татарча / tatarça
+ul,Reo tahiti
+ul,ئۇيغۇرچە / Uyghurche
+ul,Українська
+ul,اردو
+ul,Oʻzbekcha / ўзбекча
+ul,Vèneto
+ul,Tiếng Việt
+ul,Walon
+ul,Winaray
+ul,吴语
+ul,მარგალური
+ul,ייִדיש
+ul,Yorùbá
+ul,ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵏⴰⵡⴰⵢⵜ
+ul,文言
+ul,閩南語 / Bân-lâm-gí
+ul,粵語
+ul,中文
+ul,IsiZulu
+ul,Article
+ul,Talk
+ul,Read
+ul,View source
+ul,View history
+ul,Save
+ul,Read
+ul,View source
+ul,View history
+ul,Save
+ul,What links here
+ul,Related changes
+ul,Upload file
+ul,Permanent link
+ul,Page information
+ul,Cite this page
+ul,Get shortened URL
+ul,Switch to legacy parser
+ul,Download as PDF
+ul,Printable version
+ul,Abstract Wikipedia
+ul,Wikimedia Commons
+ul,Wikibooks
+ul,Wikiquote
+ul,Wikiversity
+ul,Wikidata item
+ul,Artificial general intelligence superintelligence
+ul,AI agent
+ul,Intelligent agent
+ul,Recursive self-improvement
+ul,Planning
+ul,Computer vision
+ul,General game playing
+ul,Knowledge representation
+ul,Natural language processing
+ul,Robotics
+ul,AI safety
+ul,superintelligence
+ul,Machine learning
+ul,Data mining
+ul,Symbolic
+ul,Deep learning
+ul,Bayesian networks
+ul,Evolutionary algorithms
+ul,Neuro-symbolic AI
+ul,Systems integration
+ul,Open-source
+ul,Open weights
+ul,AI data centers
+ul,Mathematics
+ul,Art Music
+ul,Bioinformatics
+ul,Deepfake
+ul,Earth sciences
+ul,Finance
+ul,Generative AI Audio Images
+ul,Government
+ul,Healthcare
+ul,Industry
+ul,Software development
+ul,Translation
+ul,Military
+ul,Physics
+ul,Projects
+ul,Music
+ul,Audio
+ul,Images
+ul,AI alignment
+ul,Artificial consciousness
+ul,The bitter lesson
+ul,Chinese room
+ul,Friendly AI
+ul,Ethics
+ul,Existential risk
+ul,Turing test
+ul,Uncanny valley
+ul,Human–AI interaction
+ul,Timeline
+ul,Progress
+ul,AI winter
+ul,AI boom
+ul,AI build-out financing
+ul,AI bubble
+ul,AI-generated violent extremist content
+ul,Anti-AI movement
+ul,Black October
+ul,Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal
+ul,Google Gemini image generation controversy
+ul,It's the Most Terrible Time of the Year
+ul,Navier–Stokes priority controversy
+ul,2026 cyberattacks by rogue OpenAI agents Hugging Face breach
+ul,Pause Giant AI Experiments
+ul,PHP2Shell
+ul,Project Panama
+ul,Removal of Sam Altman from OpenAI
+ul,Statement on AI Extinction Risk
+ul,Tay (chatbot)
+ul,Théâtre D'opéra Spatial
+ul,Voiceverse NFT plagiarism scandal
+ul,Taylor Swift deepfake pornography controversy
+ul,Grok sexual deepfake scandal
+ul,Hugging Face breach
+ul,v
+ul,t
+ul,e
+ul,"Unsupervised learning analyses a stream of data, finds patterns, and makes predictions without any other guidance. [ 47 ]"
+ul,"Supervised learning requires labelling the training data with the expected answers, and comes in two main varieties: classification (where the program must learn to predict what category the input belongs in) and regression (where the program must deduce a numeric function based on numeric input). [ 48 ]"
+ul,"Reinforcement learning is when the agent is rewarded for good responses and punished for bad ones. The agent learns to choose responses that are classified as ""good"". [ 49 ]"
+ul,Transfer learning is when the knowledge gained from one problem is applied to a new problem. [ 50 ]
+ul,Deep learning is a type of machine learning that runs inputs through biologically inspired artificial neural networks for all of these types of learning. [ 51 ]
+ul,search engines (such as Google Search )
+ul,targeting online advertisements
+ul,"recommendation systems (offered by Netflix , YouTube or Amazon ) driving internet traffic"
+ul,"targeted advertising ( AdSense , Facebook )"
+ul,virtual assistants (such as Siri or Alexa )
+ul,"autonomous vehicles (including drones , ADAS and self-driving cars )"
+ul,"automatic language translation ( Microsoft Translator , Google Translate )"
+ul,facial recognition ( Apple 's FaceID or Facebook 's DeepFace and Google 's FaceNet )
+ul,"image labelling (used by Facebook, Apple's Photos and TikTok )."
+ul,Respect the dignity of individual people
+ul,"Connect with other people sincerely, openly, and inclusively"
+ul,Care for the wellbeing of everyone
+ul,"Protect social values, justice, and the public interest"
+ul,Artificial consciousness – Hypothetical consciousness in artificial systems
+ul,Artificial intelligence and elections
+ul,Artificial intelligence content detection – Software to detect AI-generated content
+ul,Artificial intelligence in Wikimedia projects – Use of artificial intelligence to develop Wikipedia and other Wikimedia projects
+ul,Artificial mind (artifact)
+ul,Association for the Advancement of Artificial Intelligence (AAAI)
+ul,Bibliography of artificial intelligence
+ul,Behavior selection algorithm – Algorithm that selects actions for intelligent agents
+ul,Business process automation – Automation of business processes
+ul,Case-based reasoning – Process of solving new problems based on the solutions of similar past problems
+ul,Computational intelligence – Computer system simulating intelligence
+ul,Digital immortality – Hypothetical concept of storing a personality in digital form
+ul,Emergent algorithm – Algorithm exhibiting emergent behavior
+ul,Female gendering of AI technologies – Gender biases in digital technology Pages displaying short descriptions of redirect targets
+ul,Glossary of artificial intelligence – List of concepts in artificial intelligence
+ul,Intelligence amplification – Use of information technology to augment human intelligence
+ul,Intelligent agent – Software agent which acts autonomously
+ul,Intelligent automation – Software process that combines robotic process automation and artificial intelligence
+ul,List of artificial intelligence books
+ul,List of artificial intelligence algorithms
+ul,List of artificial intelligence companies
+ul,List of artificial intelligence institutions
+ul,List of artificial intelligence journals
+ul,List of artificial intelligence projects
+ul,List of university artificial intelligence research centers
+ul,Lists of open-source artificial intelligence software
+ul,List of proprietary artificial intelligence software
+ul,List of robotics software
+ul,Mind uploading – Hypothetical process of digitally emulating a brain
+ul,Organoid intelligence – Use of brain cells and brain organoids for intelligent computing
+ul,Outline of deep learning
+ul,Outline of machine learning
+ul,"Pseudorandomness – Appearing random but actually being generated by a deterministic, causal process"
+ul,Robotic process automation – Form of business process automation technology
+ul,The Last Day – 1967 Welsh science fiction novel
+ul,Wetware computer – Computer composed of organic material
+ol,"1 2 This list of intelligent traits is based on the topics covered by the major AI textbooks, including: Russell & Norvig (2021) , Luger & Stubblefield (2004) , Poole, Mackworth & Goebel (1998) and Nilsson (1998) ."
+ol,"1 2 This list of tools is based on the topics covered by the major AI textbooks, including: Russell & Norvig (2021) , Luger & Stubblefield (2004) , Poole, Mackworth & Goebel (1998) and Nilsson (1998) ."
+ol,"↑ Formal knowledge representations are used in content-based indexing and retrieval, [ 19 ] scene interpretation, [ 20 ] clinical decision support, [ 21 ] knowledge discovery (mining ""interesting"" and actionable inferences from large databases ), [ 22 ] and other areas. [ 23 ]"
+ol,"↑ A complete formal knowledge base needs to represent things such as objects, properties, categories, and relations between objects; [ 25 ] situations, events, states, and time; [ 26 ] causes and effects; [ 27 ] knowledge about knowledge (what we know about what other people know); [ 28 ] default reasoning (things humans assume are true until they are told differently and will remain true even when other facts are changing); [ 29 ] and many other aspects and domains of knowledge."
+ol,↑ Knowledge acquisition is among the reasons that expert systems proved to be inefficient for capturing knowledge. [ 31 ] [ 32 ]
+ol,"↑ ""Rational agent"" is general term used in economics , philosophy and theoretical artificial intelligence. It can refer to anything that directs its behaviour to accomplish goals, such as a person, an animal, a corporation, a nation, or in the case of AI, a computer program."
+ol,"↑ Alan Turing discussed the centrality of learning as early as 1950, in his classic paper "" Computing Machinery and Intelligence "". [ 45 ] In 1956, at the original Dartmouth AI summer conference, Ray Solomonoff wrote a report on unsupervised probabilistic machine learning: ""An Inductive Inference Machine"". [ 46 ]"
+ol,↑ See AI winter § Machine translation and the ALPAC report of 1966 .
+ol,"↑ Compared with symbolic logic, formal Bayesian inference is computationally expensive. For inference to be tractable, most observations must be conditionally independent of one another. AdSense uses a Bayesian network with over 300 million edges to learn which ads to serve. [ 98 ]"
+ol,"↑ Expectation–maximisation, one of the most popular algorithms in machine learning, allows clustering in the presence of unknown latent variables . [ 100 ]"
+ol,"↑ In statistics, a bias is a systematic error or deviation from the correct value. But in the context of fairness , it refers to a tendency in favour or against a certain group or individual characteristic, usually in a way that is considered unfair or harmful. A statistically unbiased AI system that produces disparate outcomes for different demographic groups may thus be viewed as biased in the ethical sense. [ 253 ]"
+ol,"↑ Including Jon Kleinberg ( Cornell University ), Sendhil Mullainathan ( University of Chicago ), Cynthia Chouldechova ( Carnegie Mellon ) and Sam Corbett-Davis ( Stanford ) [ 263 ]"
+ol,"↑ Moritz Hardt (a director at the Max Planck Institute for Intelligent Systems ) argues that machine learning ""is fundamentally the wrong tool for a lot of domains, where you're trying to design interventions and mechanisms that change the world."" [ 268 ]"
+ol,"↑ When the law was passed in 2018, it still contained a form of this provision."
+ol,"↑ This is the United Nations ' definition, and includes things like land mines as well. [ 304 ]"
+ol,"↑ ""Electronic brain"" was the term used by the press around this time. [ 376 ] [ 378 ]"
+ol,"↑ Daniel Crevier wrote, ""the conference is generally recognized as the official birthdate of the new science."" [ 382 ] Russell and Norvig called the conference ""the inception of artificial intelligence."" [ 380 ]"
+ol,"↑ Russell and Norvig wrote ""for the next 20 years the field would be dominated by these people and their students."" [ 383 ]"
+ol,"↑ The programs described are Arthur Samuel 's checkers program for the IBM 701 , Daniel Bobrow 's STUDENT , Newell and Simon 's Logic Theorist and Terry Winograd 's SHRDLU ."
+ol,↑ Embodied approaches to AI [ 395 ] were championed by Hans Moravec [ 396 ] and Rodney Brooks [ 397 ] and went by many names: Nouvelle AI . [ 397 ] Developmental robotics . [ 398 ]
+ol,↑ Some form of deep neural networks (without a specific learning algorithm) were described by: Warren S. McCulloch and Walter Pitts (1943); [ 380 ] Alan Turing (1948); [ 406 ] Karl Steinbuch and Roger David Joseph (1961). [ 407 ] Deep or recurrent networks that learned (or used gradient descent) were developed by: Frank Rosenblatt (1957); [ 406 ] Oliver Selfridge (1959); [ 407 ] Alexey Ivakhnenko and Valentin Lapa (1965); [ 408 ] Kaoru Nakano (1971); [ 409 ] Shun-Ichi Amari (1972); [ 409 ] and John Joseph Hopfield (1982). [ 409 ] Precursors to backpropagation were developed by: Henry J. Kelley (1960); [ 406 ] Arthur E. Bryson (1962); [ 406 ] Stuart Dreyfus (1962); [ 406 ] Arthur E. Bryson and Yu-Chi Ho (1969). [ 406 ] Backpropagation was independently developed by: Seppo Linnainmaa (1970); [ 410 ] and Paul Werbos (1974). [ 406 ] Geoffrey Hinton and his collaborators demonstrated the viability of back propagation for neural networks in 1986. [ 406 ] [ 411 ]
+ol,"↑ Jack Clark wrote in Bloomberg : ""After a half-decade of quiet breakthroughs in artificial intelligence, 2015 has been a landmark year. Computers are smarter and learning faster than ever"", and noted that the number of software projects that use machine learning at Google increased from a ""sporadic usage"" in 2012 to more than 2,700 projects in 2015. [ 414 ]"
+ol,"↑ Nils Nilsson wrote in 1983: ""Simply put, there is wide disagreement in the field about what AI is all about."" [ 448 ]"
+ol,"↑ Daniel Crevier wrote that ""time has proven the accuracy and perceptiveness of some of Dreyfus's comments. Had he formulated them less aggressively, constructive actions they suggested might have been taken much earlier."" [ 453 ]"
+ol,"↑ Searle presented this definition of ""Strong AI"" in 1999. [ 464 ] Searle's original formulation was ""The appropriately programmed computer really is a mind, in the sense that computers given the right programs can be literally said to understand and have other cognitive states."" [ 465 ] Strong AI is defined similarly by Russell and Norvig : ""Strong AI – the assertion that machines that do so are actually consciously thinking (as opposed to simulating thinking)."" [ 466 ]"
+ol,"1 2 3 Russell & Norvig (2021) , pp. 1–4."
+ol,"↑ Russell & Norvig (2021 , §1.2) ."
+ol,"↑ ""Tech companies want to build artificial general intelligence. But who decides when AGI is attained?"" . AP News . 4 April 2024 . Retrieved 20 May 2025 ."
+ol,"1 2 Dartmouth workshop : Russell & Norvig (2021 , p. 18) , McCorduck (2004 , pp. 111–136) , NRC (1999 , pp. 200–201) The proposal: McCarthy et al. (1955)"
+ol,"1 2 Successful programs of the 1960s: McCorduck (2004 , pp. 243–252) , Crevier (1993 , pp. 52–107) , Moravec (1988 , p. 9) , Russell & Norvig (2021 , pp. 19–21)"
+ol,"1 2 Funding initiatives in the early 1980s: Fifth Generation Project (Japan), Alvey (UK), Microelectronics and Computer Technology Corporation (US), Strategic Computing Initiative (US): McCorduck (2004 , pp. 426–441) , Crevier (1993 , pp. 161–162, 197–203, 211, 240) , Russell & Norvig (2021 , p. 23) , NRC (1999 , pp. 210–211) , Newquist (1994 , pp. 235–248)"
+ol,"1 2 First AI Winter , Lighthill report , Mansfield Amendment : Crevier (1993 , pp. 115–117) , Russell & Norvig (2021 , pp. 21–22) , NRC (1999 , pp. 212–213) , Howe (1994) , Newquist (1994 , pp. 189–201)"
+ol,"1 2 Second AI Winter : Russell & Norvig (2021 , p. 24) , McCorduck (2004 , pp. 430–435) , Crevier (1993 , pp. 209–210) , NRC (1999 , pp. 214–216) , Newquist (1994 , pp. 301–318)"
+ol,"1 2 3 Deep learning revolution, AlexNet : Russell & Norvig (2021 , p. 26) , Christian (2020 , pp. 21–22) , Goldman (2022) , McKinsey (2018)"
+ol,↑ Toews (2023) .
+ol,"1 2 ""Rising Emissions, Depleting Water and Vanishing Land—UN Scientists: AI Is Threatening Natural Resources for Billions"" . United Nations University Institute for Water, Environment and Health . Retrieved 20 July 2026 ."
+ol,"↑ Problem-solving, puzzle solving, game playing, and deduction: Russell & Norvig (2021 , chpt. 3–5) , Russell & Norvig (2021 , chpt. 6) ( constraint satisfaction ), Poole, Mackworth & Goebel (1998 , chpt. 2, 3, 7, 9) , Luger & Stubblefield (2004 , chpt. 3, 4, 6, 8) , Nilsson (1998 , chpt. 7–12)"
+ol,"↑ Uncertain reasoning: Russell & Norvig (2021 , chpt. 12–18) , Poole, Mackworth & Goebel (1998 , pp. 345–395) , Luger & Stubblefield (2004 , pp. 333–381) , Nilsson (1998 , chpt. 7–12)"
+ol,"1 2 3 Intractability and efficiency and the combinatorial explosion : Russell & Norvig (2021 , p. 21)"
+ol,"1 2 3 Psychological evidence of the prevalence of sub-symbolic reasoning and knowledge: Kahneman (2011) , Dreyfus & Dreyfus (1986) , Wason & Shapiro (1966) , Kahneman, Slovic & Tversky (1982)"
+ol,"↑ Metz, Rachel; Bloomberg. ""OpenAI releases o1 model with human-like reasoning"" . Fortune . Retrieved 10 June 2026 ."
+ol,"↑ Garcez, Artur (30 May 2025). Vass, Steven (ed.). ""Neurosymbolic AI is the answer to large language models' inability to stop hallucinating"". The Conversation . doi : 10.64628/AB.5gpku36ct ."
+ol,"↑ Knowledge representation and knowledge engineering : Russell & Norvig (2021 , chpt. 10) , Poole, Mackworth & Goebel (1998 , pp. 23–46, 69–81, 169–233, 235–277, 281–298, 319–345) , Luger & Stubblefield (2004 , pp. 227–243) , Nilsson (1998 , chpt. 17.1–17.4, 18)"
+ol,↑ Smoliar & Zhang (1994) .
+ol,↑ Neumann & Möller (2008) .
+ol,"↑ Kuperman, Reichley & Bailey (2006) ."
+ol,↑ McGarry (2005) .
+ol,"↑ Bertini, Del Bimbo & Torniai (2006) ."
+ol,"↑ Russell & Norvig (2021) , pp. 272."
+ol,"↑ Representing categories and relations: Semantic networks , description logics , inheritance (including frames , and scripts ): Russell & Norvig (2021 , §10.2 & 10.5), Poole, Mackworth & Goebel (1998 , pp. 174–177), Luger & Stubblefield (2004 , pp. 248–258), Nilsson (1998 , chpt. 18.3)"
+ol,"↑ Representing events and time: Situation calculus , event calculus , fluent calculus (including solving the frame problem ): Russell & Norvig (2021 , §10.3), Poole, Mackworth & Goebel (1998 , pp. 281–298), Nilsson (1998 , chpt. 18.2)"
+ol,"↑ Causal calculus : Poole, Mackworth & Goebel (1998 , pp. 335–337)"
+ol,"↑ Representing knowledge about knowledge: Belief calculus, modal logics : Russell & Norvig (2021 , §10.4), Poole, Mackworth & Goebel (1998 , pp. 275–277)"
+ol,"1 2 Default reasoning , Frame problem , default logic , non-monotonic logics , circumscription , closed world assumption , abduction : Russell & Norvig (2021 , §10.6), Poole, Mackworth & Goebel (1998 , pp. 248–256, 323–335), Luger & Stubblefield (2004 , pp. 335–363), Nilsson (1998 , ~18.3.3)
+(Poole et al. places abduction under ""default reasoning"". Luger et al. places this under ""uncertain reasoning"")."
+ol,"1 2 Breadth of commonsense knowledge: Lenat & Guha (1989 , Introduction) , Crevier (1993 , pp. 113–114) , Moravec (1988 , p. 13) , Russell & Norvig (2021 , pp. 241, 385, 982) ( qualification problem )"
+ol,"↑ Newquist (1994) , p. 296."
+ol,"↑ Crevier (1993) , pp. 204–208."
+ol,"↑ Huang, Lei; Yu, Weijiang; Ma, Weitao; Zhong, Weihong; Feng, Zhangyin; Wang, Haotian; Chen, Qianglong; Peng, Weihua; Feng, Xiaocheng; Qin, Bing; Liu, Ting (2025). ""A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions"". ACM Transactions on Information Systems . 43 (2): 1– 55. arXiv : 2311.05232 . doi : 10.1145/3703155 ."
+ol,"↑ Russell & Norvig (2021) , p. 528."
+ol,"↑ Automated planning : Russell & Norvig (2021 , chpt. 11) ."
+ol,"↑ Automated decision making , Decision theory : Russell & Norvig (2021 , chpt. 16–18) ."
+ol,"↑ Classical planning : Russell & Norvig (2021 , Section 11.2) ."
+ol,"↑ Sensorless or ""conformant"" planning, contingent planning, replanning (a.k.a. online planning): Russell & Norvig (2021 , Section 11.5) ."
+ol,"↑ Trust, interpretability, and explainability: Russell & Norvig (2021 , Section 19.9.4) ."
+ol,"↑ Uncertain preferences: Russell & Norvig (2021 , Section 16.7) Inverse reinforcement learning : Russell & Norvig (2021 , Section 22.6)"
+ol,"↑ Information value theory : Russell & Norvig (2021 , Section 16.6) ."
+ol,"↑ Markov decision process : Russell & Norvig (2021 , chpt. 17) ."
+ol,"↑ Game theory and multi-agent decision theory: Russell & Norvig (2021 , chpt. 18) ."
+ol,"↑ Learning : Russell & Norvig (2021 , chpt. 19–22) , Poole, Mackworth & Goebel (1998 , pp. 397–438) , Luger & Stubblefield (2004 , pp. 385–542) , Nilsson (1998 , chpt. 3.3, 10.3, 17.5, 20)"
+ol,↑ Turing (1950) .
+ol,↑ Solomonoff (1956) .
+ol,"↑ Unsupervised learning : Russell & Norvig (2021 , pp. 653) (definition), Russell & Norvig (2021 , pp. 738–740) ( cluster analysis ), Russell & Norvig (2021 , pp. 846–860) ( word embedding )"
+ol,"1 2 Supervised learning : Russell & Norvig (2021 , §19.2) (Definition), Russell & Norvig (2021 , Chpt. 19–20) (Techniques)"
+ol,"↑ Reinforcement learning : Russell & Norvig (2021 , chpt. 22) , Luger & Stubblefield (2004 , pp. 442–449)"
+ol,"↑ Transfer learning : Russell & Norvig (2021 , pp. 281) , The Economist (2016)"
+ol,"↑ ""Artificial Intelligence (AI): What Is AI and How Does It Work?"" . Built In . Retrieved 30 October 2023 ."
+ol,"↑ Computational learning theory : Russell & Norvig (2021 , pp. 672–674) , Jordan & Mitchell (2015)"
+ol,"↑ Natural language processing (NLP): Russell & Norvig (2021 , chpt. 23–24) , Poole, Mackworth & Goebel (1998 , pp. 91–104) , Luger & Stubblefield (2004 , pp. 591–632)"
+ol,"↑ Subproblems of NLP : Russell & Norvig (2021 , pp. 849–850)"
+ol,"↑ Masterman, Margaret (1939). ""Language, cohesion and form"" . Alfred University Library . Retrieved 14 July 2026 ."
+ol,"↑ Masterman, Margaret. Wilks, Yorick (ed.). ""Language, Cohesion and Form"" (PDF) . Cambridge University Press . p. 7 . Retrieved 14 July 2026 ."
+ol,"↑ Russell & Norvig (2021) , pp. 856–858."
+ol,↑ Dickson (2022) .
+ol,"↑ Modern statistical and deep learning approaches to NLP : Russell & Norvig (2021 , chpt. 24) , Cambria & White (2014)"
+ol,↑ Vincent (2019) .
+ol,"↑ Russell & Norvig (2021) , pp. 875–878."
+ol,↑ Bushwick (2023) .
+ol,"↑ Computer vision : Russell & Norvig (2021 , chpt. 25) , Nilsson (1998 , chpt. 6)"
+ol,"↑ Russell & Norvig (2021) , pp. 849–850."
+ol,"↑ Russell & Norvig (2021) , pp. 895–899."
+ol,"↑ Russell & Norvig (2021) , pp. 899–901."
+ol,↑ Challa et al. (2011) .
+ol,"↑ Russell & Norvig (2021) , pp. 931–938."
+ol,↑ MIT AIL (2014) .
+ol,"↑ Affective computing : Thro (1993) , Edelson (1991) , Tao & Tan (2005) , Scassellati (2002)"
+ol,↑ Waddell (2018) .
+ol,↑ Poria et al. (2017) .
+ol,"1 2 Artificial general intelligence : Russell & Norvig (2021 , pp. 32–33, 1020–1021) Proposal for the modern version: Pennachin & Goertzel (2007) Warnings of overspecialisation in AI from leading researchers: Nilsson (1995) , McCarthy (2007) , Beal & Winston (2009)"
+ol,"↑ State space search : Russell & Norvig (2021 , chpt. 3)"
+ol,"↑ Russell & Norvig (2021) , sect. 11.2."
+ol,"↑ Uninformed searches ( breadth first search , depth-first search and general state space search ): Russell & Norvig (2021 , sect. 3.4) , Poole, Mackworth & Goebel (1998 , pp. 113–132) , Luger & Stubblefield (2004 , pp. 79–121) , Nilsson (1998 , chpt. 8)"
+ol,"↑ Heuristic or informed searches (e.g., greedy best first and A* ): Russell & Norvig (2021 , sect. 3.5) , Poole, Mackworth & Goebel (1998 , pp. 132–147) , Poole & Mackworth (2017 , sect. 3.6) , Luger & Stubblefield (2004 , pp. 133–150)"
+ol,"↑ Adversarial search : Russell & Norvig (2021 , chpt. 5)"
+ol,"↑ Local or "" optimisation "" search: Russell & Norvig (2021 , chpt. 4)"
+ol,"↑ Singh Chauhan, Nagesh (18 December 2020). ""Optimization Algorithms in Neural Networks"" . KDnuggets . Retrieved 13 January 2024 ."
+ol,"↑ Evolutionary computation : Russell & Norvig (2021 , sect. 4.1.2)"
+ol,↑ Merkle & Middendorf (2013) .
+ol,"↑ Logic : Russell & Norvig (2021 , chpts. 6–9) , Luger & Stubblefield (2004 , pp. 35–77) , Nilsson (1998 , chpt. 13–16)"
+ol,"↑ Propositional logic : Russell & Norvig (2021 , chpt. 6) , Luger & Stubblefield (2004 , pp. 45–50) , Nilsson (1998 , chpt. 13)"
+ol,"↑ First-order logic and features such as equality : Russell & Norvig (2021 , chpt. 7) , Poole, Mackworth & Goebel (1998 , pp. 268–275) , Luger & Stubblefield (2004 , pp. 50–62) , Nilsson (1998 , chpt. 15)"
+ol,"↑ Logical inference : Russell & Norvig (2021 , chpt. 10)"
+ol,"↑ logical deduction as search: Russell & Norvig (2021 , sects. 9.3, 9.4) , Poole, Mackworth & Goebel (1998 , pp. ~46–52) , Luger & Stubblefield (2004 , pp. 62–73) , Nilsson (1998 , chpt. 4.2, 7.2)"
+ol,"↑ Resolution and unification : Russell & Norvig (2021 , sections 7.5.2, 9.2, 9.5)"
+ol,"↑ Warren, D.H.; Pereira, L.M.; Pereira, F. (1977). ""Prolog-the language and its implementation compared with Lisp"". ACM SIGPLAN Notices . 12 (8): 109– 115. doi : 10.1145/872734.806939 ."
+ol,"↑ Fuzzy logic: Russell & Norvig (2021 , pp. 214, 255, 459) , Scientific American (1999)"
+ol,"1 2 Stochastic methods for uncertain reasoning: Russell & Norvig (2021 , chpt. 12–18, 20) , Poole, Mackworth & Goebel (1998 , pp. 345–395) , Luger & Stubblefield (2004 , pp. 165–191, 333–381) , Nilsson (1998 , chpt. 19)"
+ol,"↑ decision theory and decision analysis : Russell & Norvig (2021 , chpt. 16–18) , Poole, Mackworth & Goebel (1998 , pp. 381–394)"
+ol,"↑ Information value theory : Russell & Norvig (2021 , sect. 16.6)"
+ol,"↑ Markov decision processes and dynamic decision networks : Russell & Norvig (2021 , chpt. 17)"
+ol,"1 2 3 Stochastic temporal models: Russell & Norvig (2021 , chpt. 14) Hidden Markov model : Russell & Norvig (2021 , sect. 14.3) Kalman filters : Russell & Norvig (2021 , sect. 14.4) Dynamic Bayesian networks : Russell & Norvig (2021 , sect. 14.5)"
+ol,"↑ Game theory and mechanism design : Russell & Norvig (2021 , chpt. 18)"
+ol,"↑ Bayesian networks : Russell & Norvig (2021 , sects. 12.5–12.6, 13.4–13.5, 14.3–14.5, 16.5, 20.2–20.3) , Poole, Mackworth & Goebel (1998 , pp. 361–381) , Luger & Stubblefield (2004 , pp. ~182–190, ≈363–379) , Nilsson (1998 , chpt. 19.3–19.4)"
+ol,"↑ Domingos (2015) , chpt. 6."
+ol,"↑ Bayesian inference algorithm: Russell & Norvig (2021 , sect. 13.3–13.5) , Poole, Mackworth & Goebel (1998 , pp. 361–381) , Luger & Stubblefield (2004 , pp. ~363–379) , Nilsson (1998 , chpt. 19.4 & 7)"
+ol,"↑ Domingos (2015) , p. 210."
+ol,"↑ Bayesian learning and the expectation–maximisation algorithm : Russell & Norvig (2021 , chpt. 20) , Poole, Mackworth & Goebel (1998 , pp. 424–433) , Nilsson (1998 , chpt. 20) , Domingos (2015 , p. 210)"
+ol,"↑ Bayesian decision theory and Bayesian decision networks : Russell & Norvig (2021 , sect. 16.5)"
+ol,"↑ Statistical learning methods and classifiers : Russell & Norvig (2021 , chpt. 20) ,"
+ol,"↑ Ciaramella, Alberto ; Ciaramella, Marco (2024). Introduction to Artificial Intelligence: from data analysis to generative AI . Intellisemantic Editions. ISBN 978-8-8947-8760-3 ."
+ol,"↑ Decision trees : Russell & Norvig (2021 , sect. 19.3) , Domingos (2015 , p. 88)"
+ol,"↑ Non-parameteric learning models such as K-nearest neighbour and support vector machines : Russell & Norvig (2021 , sect. 19.7) , Domingos (2015 , p. 187) (k-nearest neighbour) Domingos (2015 , p. 88) (kernel methods)"
+ol,"↑ Domingos (2015) , p. 152."
+ol,"↑ Naive Bayes classifier : Russell & Norvig (2021 , sect. 12.6) , Domingos (2015 , p. 152)"
+ol,"1 2 Neural networks: Russell & Norvig (2021 , chpt. 21) , Domingos (2015 , Chapter 4)"
+ol,"↑ Gradient calculation in computational graphs, backpropagation , automatic differentiation : Russell & Norvig (2021 , sect. 21.2) , Luger & Stubblefield (2004 , pp. 467–474) , Nilsson (1998 , chpt. 3.3)"
+ol,"↑ Universal approximation theorem : Russell & Norvig (2021 , p. 752) The theorem: Cybenko (1988) , Hornik, Stinchcombe & White (1989)"
+ol,"↑ Feedforward neural networks : Russell & Norvig (2021 , sect. 21.1)"
+ol,"↑ Perceptrons : Russell & Norvig (2021 , pp. 21, 22, 683, 22)"
+ol,"1 2 Deep learning : Russell & Norvig (2021 , chpt. 21) , Goodfellow, Bengio & Courville (2016) , Hinton et al. (2016) , Schmidhuber (2015)"
+ol,"↑ Recurrent neural networks : Russell & Norvig (2021 , sect. 21.6)"
+ol,"↑ Convolutional neural networks : Russell & Norvig (2021 , sect. 21.3)"
+ol,"↑ Sindhu V, Nivedha S, Prakash M (February 2020). ""An Empirical Science Research on Bioinformatics in Machine Learning"" . Journal of Mechanics of Continua and Mathematical Sciences (7). doi : 10.26782/jmcms.spl.7/2020.02.00006 ."
+ol,"↑ Deng & Yu (2014) , pp. 199–200."
+ol,"↑ Russell and Norvig wrote: ""the true reasons for the success of deep learning have yet to be fully elucidated"". ( Russell & Norvig 2021 , p. 750)"
+ol,"↑ Metz, Cade; Weise, Karen (5 May 2025). ""A.I. Hallucinations Are Getting Worse, Even as New Systems Become More Powerful"" . The New York Times . ISSN 0362-4331 . Retrieved 6 May 2025 ."
+ol,↑ Smith (2023) .
+ol,"↑ ""Explained: Generative AI"" . MIT News | Massachusetts Institute of Technology . 9 November 2023."
+ol,"↑ ""AI Writing and Content Creation Tools"" . MIT Sloan Teaching & Learning Technologies . Archived from the original on 25 December 2023 . Retrieved 25 December 2023 ."
+ol,↑ Marmouyet (2023) .
+ol,↑ Kobielus (2019) .
+ol,"↑ Thomason, James (21 May 2024). ""Mojo Rising: The resurgence of AI-first programming languages"" . VentureBeat . Archived from the original on 27 June 2024 . Retrieved 26 May 2024 ."
+ol,"↑ Wodecki, Ben (5 May 2023). ""7 AI Programming Languages You Need to Know"" . AI Business . Archived from the original on 25 July 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Plumb, Taryn (18 September 2024). ""Why Jensen Huang and Marc Benioff see 'gigantic' opportunity for agentic AI"" . VentureBeat . Archived from the original on 5 October 2024 . Retrieved 4 October 2024 ."
+ol,"↑ Mims, Christopher (19 September 2020). ""Huang's Law Is the New Moore's Law, and Explains Why Nvidia Wants Arm"" . The Wall Street Journal . ISSN 0099-9660 . Archived from the original on 2 October 2023 . Retrieved 19 January 2025 ."
+ol,"↑ Jumper, J.; Evans, R.; Pritzel, A. (2021). ""Highly accurate protein structure prediction with AlphaFold"" . Nature . 596 (7873): 583– 589. Bibcode : 2021Natur.596..583J . doi : 10.1038/s41586-021-03819-2 . PMC 8371605 . PMID 34265844 ."
+ol,"↑ ""AI discovers new class of antibiotics to kill drug-resistant bacteria"" . New Scientist . 20 December 2023. Archived from the original on 16 September 2024 . Retrieved 5 October 2024 ."
+ol,"↑ ""AI speeds up drug design for Parkinson's ten-fold"" . University of Cambridge . Cambridge University. 17 April 2024. Archived from the original on 5 October 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Horne, Robert I.; Andrzejewska, Ewa A.; Alam, Parvez; Brotzakis, Z. Faidon; Srivastava, Ankit; Aubert, Alice; Nowinska, Magdalena; Gregory, Rebecca C.; Staats, Roxine; Possenti, Andrea; Chia, Sean; Sormanni, Pietro; Ghetti, Bernardino; Caughey, Byron; Knowles, Tuomas P. J.; Vendruscolo, Michele (17 April 2024). ""Discovery of potent inhibitors of α-synuclein aggregation using structure-based iterative learning"" . Nature Chemical Biology . 20 (5). Nature: 634– 645. doi : 10.1038/s41589-024-01580-x . PMC 11062903 . PMID 38632492 ."
+ol,"↑ Basu, Mohana (15 April 2026). ""Dozens of AI disease-prediction models were trained on dubious data"" . Nature . doi : 10.1038/d41586-026-00697-4 . ISSN 1476-4687 . PMID 41986680 ."
+ol,"↑ Gibson, Alexander D.; White, Nicole M.; Collins, Gary S.; Barnett, Adrian G. (4 June 2026). ""Evidence of unreliable data and poor data provenance in clinical prediction model research and clinical practice"" . BMC Medicine . 24 (1) 386. doi : 10.1186/s12916-026-04981-y . ISSN 1741-7015 . PMC 13352761 . PMID 42243840 ."
+ol,"↑ Grant, Eugene F.; Lardner, Rex (25 July 1952). ""The Talk of the Town – It"" . The New Yorker . ISSN 0028-792X . Archived from the original on 16 February 2020 . Retrieved 28 January 2024 ."
+ol,"↑ Anderson, Mark Robert (11 May 2017). ""Twenty years on from Deep Blue vs Kasparov: how a chess match started the big data revolution"" . The Conversation . Archived from the original on 17 September 2024 . Retrieved 28 January 2024 ."
+ol,"↑ Markoff, John (16 February 2011). ""Computer Wins on 'Jeopardy!': Trivial, It's Not"" . The New York Times . ISSN 0362-4331 . Archived from the original on 22 October 2014 . Retrieved 28 January 2024 ."
+ol,"↑ Byford, Sam (27 May 2017). ""AlphaGo retires from competitive Go after defeating world number one 3–0"" . The Verge . Archived from the original on 7 June 2017 . Retrieved 28 January 2024 ."
+ol,"↑ Brown, Noam; Sandholm, Tuomas (30 August 2019). ""Superhuman AI for multiplayer poker"". Science . 365 (6456): 885– 890. Bibcode : 2019Sci...365..885B . doi : 10.1126/science.aay2400 . PMID 31296650 ."
+ol,"↑ ""MuZero: Mastering Go, chess, shogi and Atari without rules"" . Google DeepMind . 23 December 2020 . Retrieved 28 January 2024 ."
+ol,"↑ Sample, Ian (30 October 2019). ""AI becomes grandmaster in 'fiendishly complex' StarCraft II"" . The Guardian . ISSN 0261-3077 . Archived from the original on 29 December 2020 . Retrieved 28 January 2024 ."
+ol,"↑ Wurman, P. R.; Barrett, S.; Kawamoto, K. (2022). ""Outracing champion Gran Turismo drivers with deep reinforcement learning"" (PDF) . Nature . 602 (7896): 223– 228. Bibcode : 2022Natur.602..223W . doi : 10.1038/s41586-021-04357-7 . PMID 35140384 ."
+ol,"↑ Wilkins, Alex (13 March 2024). ""Google AI learns to play open-world video games by watching them"" . New Scientist . Archived from the original on 26 July 2024 . Retrieved 21 July 2024 ."
+ol,"↑ Franzen, Carl (9 January 2025). ""Microsoft's new rStar-Math technique upgrades small models to outperform OpenAI's o1-preview at math problems"" . VentureBeat . Retrieved 26 January 2025 ."
+ol,"↑ ""AlphaEvolve Tackles Kissing Problem and More | AlphaEvolve made several mathematical discoveries and practical optimizations"" . IEEE Spectrum . 14 May 2025 . Retrieved 7 June 2025 ."
+ol,"↑ Roberts, Siobhan (25 July 2024). ""AI achieves silver-medal standard solving International Mathematical Olympiad problems"" . The New York Times . Archived from the original on 26 September 2024 . Retrieved 7 August 2024 ."
+ol,"↑ Metz, Cade (21 July 2025). ""Google A.I. System Wins Gold Medal in International Math Olympiad"" . The New York Times . ISSN 0362-4331 . Retrieved 24 July 2025 ."
+ol,"↑ Hsu, Jeremy (2 June 2026). ""Mathematicians warn of AI threats to profession as industry encroaches"" . Ars Technica . Retrieved 8 June 2026 ."
+ol,"1 2 Howlett, Joseph. ""Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math"" . Scientific American . Retrieved 20 November 2026 ."
+ol,"↑ ""OpenAI says it cracked 90-year-old maths problem in 88 hours"" . BBC News . 8 September 2026. Archived from the original on 9 September 2026 . Retrieved 9 September 2026 ."
+ol,"↑ M. Nicolas, J. Firzli: Pensions Age / European Pensions magazine, ""Artificial Intelligence: Ask the Industry"", May–June 2024. https://videovoice.org/ai-in-finance-innovation-entrepreneurship-vs-over-regulation-with-the-eus-artificial-intelligence-act-wont-work-as-intended/ Archived 11 September 2024 at the Wayback Machine ."
+ol,"1 2 Slyusar, Vadym (2019). Artificial intelligence as the basis of future control networks (Preprint). doi : 10.13140/RG.2.2.30247.50087 ."
+ol,"1 2 Congressional Research Service (2019). Artificial Intelligence and National Security (PDF) . Washington, DC: Congressional Research Service. Archived (PDF) from the original on 8 May 2020 . Retrieved 25 February 2024 . PD-notice"
+ol,"↑ Abraham, Yuval (3 April 2024). "" 'Lavender': The AI machine directing Israel's bombing spree in Gaza"" . +972 Magazine . Archived from the original on 10 October 2024 . Retrieved 6 April 2024 ."
+ol,"↑ Davies, Harry; McKernan, Bethan; Sabbagh, Dan (1 December 2023). "" 'The Gospel': how Israel uses AI to select bombing targets in Gaza"" . The Guardian . Archived from the original on 6 December 2023 . Retrieved 4 December 2023 ."
+ol,"↑ Marti, J. Werner (10 August 2024). ""Drohnen haben den Krieg in der Ukraine revolutioniert, doch sie sind empfindlich auf Störsender – deshalb sollen sie jetzt autonom operieren"" . Neue Zürcher Zeitung (in German). Archived from the original on 10 August 2024 . Retrieved 10 August 2024 ."
+ol,"↑ Banh, Leonardo; Strobel, Gero (2023). ""Generative artificial intelligence"" . Electronic Markets . 33 (1) 63. doi : 10.1007/s12525-023-00680-1 . hdl : 10419/306304 ."
+ol,"↑ Pasick, Adam (27 March 2023). ""Artificial Intelligence Glossary: Neural Networks and Other Terms Explained"" . The New York Times . ISSN 0362-4331 . Archived from the original on 1 September 2023 . Retrieved 22 April 2023 ."
+ol,"↑ Griffith, Erin; Metz, Cade (27 January 2023). ""Anthropic Said to Be Closing In on $300 Million in New A.I. Funding"" . The New York Times . Archived from the original on 9 December 2023 . Retrieved 14 March 2023 ."
+ol,"↑ Lanxon, Nate; Bass, Dina; Davalos, Jackie (10 March 2023). ""A Cheat Sheet to AI Buzzwords and Their Meanings"" . Bloomberg News . Archived from the original on 17 November 2023 . Retrieved 14 March 2023 ."
+ol,"↑ Roose, Kevin (21 October 2022). ""A Coming-Out Party for Generative A.I., Silicon Valley's New Craze"" . The New York Times . Archived from the original on 15 February 2023 . Retrieved 14 March 2023 ."
+ol,"↑ Shahaf, Tal; Shahaf, Tal (23 October 2025). ""Lightricks unveils powerful AI video model challenging OpenAI and Google"" . Ynetglobal . Retrieved 22 December 2025 ."
+ol,"↑ Metz, Cade (15 February 2024). ""OpenAI Unveils A.I. That Instantly Generates Eye-Popping Videos"" . The New York Times . ISSN 0362-4331 . Archived from the original on 15 February 2024 . Retrieved 16 February 2024 ."
+ol,↑ Dataetisk Råd (16 January 2025). Hvad er generativ AI? [ What is generative AI? ] (PDF) (Report) (in Danish).
+ol,"↑ ""OpenAI admits AI hallucinations are mathematically inevitable, not just engineering flaws"" . Computerworld . Archived from the original on 20 October 2026 . Retrieved 21 October 2026 ."
+ol,"↑ ""Goldman Sachs is seeing the first signs of AI taking American jobs"" ."
+ol,"↑ Taeihagh, Araz (4 April 2025). ""Governance of Generative AI"" . Policy and Society . 44 (1): 1– 22. doi : 10.1093/polsoc/puaf001 . ISSN 1449-4035 . Archived from the original on 13 November 2025 . Retrieved 29 November 2025 ."
+ol,"↑ Simon, Felix M.; Altay, Sacha; Mercier, Hugo (18 October 2023). ""Misinformation reloaded? Fears about the impact of generative AI on misinformation are overblown"" . Harvard Kennedy School Misinformation Review . doi : 10.37016/mr-2020-127 ."
+ol,"↑ Hobbs, Tawnell D.; Ivory, Danielle; Sun, Yanan (16 December 2026). ""How Hackers Are Stealing Your Deepest Secrets"" . The New York Times . Retrieved 17 December 2026 ."
+ol,"↑ ""How AI is reshaping human skills and thinking"" ."
+ol,"↑ ""New AI systems collide with copyright law"" . BBC News . 1 August 2023 . Retrieved 28 September 2024 ."
+ol,"↑ Hoffman, Benjamin (11 June 2024). ""First Came 'Spam.' Now, With A.I., We've Got 'Slop' "" . The New York Times . ISSN 0362-4331 . Archived from the original on 26 August 2024 . Retrieved 27 August 2024 ."
+ol,"↑ ""AI has an environmental problem. Here's what the world can do about that"" . www.unep.org . 21 September 2024. Archived from the original on 9 May 2026 . Retrieved 20 August 2025 ."
+ol,"↑ Poole, David; Mackworth, Alan (2023). Artificial Intelligence, Foundations of Computational Agents (3rd ed.). Cambridge University Press. doi : 10.1017/9781009258227 . ISBN 978-1-0092-5819-7 ."
+ol,"↑ Russell, Stuart; Norvig, Peter (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson. ISBN 978-0-1346-1099-3 ."
+ol,"↑ ""Why agents are the next frontier of generative AI"" . McKinsey Digital . 24 July 2024. Archived from the original on 3 October 2024 . Retrieved 10 August 2024 ."
+ol,"↑ Peters, Jay (14 March 2023). ""The Bing AI bot has been secretly running GPT-4"" . The Verge . Archived from the original on 15 November 2026 . Retrieved 17 November 2026 ."
+ol,"↑ Grant, Nico; Robertson, Katie (1 June 2024). ""Google's A.I. Search Leaves Publishers Scrambling"" . The New York Times . ISSN 0362-4331 . Retrieved 3 August 2026 ."
+ol,"↑ Wiggers, Kyle; Levy, Karyne (20 May 2025). ""Google I/O 2025: Everything announced at this year's developer conference"" . TechCrunch . Archived from the original on 15 January 2026 . Retrieved 26 February 2026 ."
+ol,"↑ Figueiredo, Mayara Costa; Ankrah, Elizabeth; Powell, Jacquelyn E.; Epstein, Daniel A.; Chen, Yunan (12 January 2024). ""Powered by AI: Examining How AI Descriptions Influence Perceptions of Fertility Tracking Applications"". Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies . 7 (4): 1– 24. doi : 10.1145/3631414 ."
+ol,"↑ Power, Jennifer; Pym, Tinonee; James, Alexandra; Waling, Andrea (5 July 2024). ""Smart Sex Toys: A Narrative Review of Recent Research on Cultural, Health and Safety Considerations"" . Current Sexual Health Reports . 16 (3): 199– 215. doi : 10.1007/s11930-024-00392-3 . ISSN 1548-3592 ."
+ol,"↑ Marcantonio, Tiffany L.; Avery, Gracie; Thrash, Anna; Leone, Ruschelle M. (10 September 2024). ""Large Language Models in an App: Conducting a Qualitative Synthetic Data Analysis of How Snapchat's 'My AI' Responds to Questions About Sexual Consent, Sexual Refusals, Sexual Assault, and Sexting"" . The Journal of Sex Research . 62 (9): 1905– 1919. doi : 10.1080/00224499.2024.2396457 . PMC 11891083 . PMID 39254628 ."
+ol,"↑ Hanson, Kenneth R.; Bolthouse, Hannah (2024). "" ""Replika Removing Erotic Role-Play Is Like Grand Theft Auto Removing Guns or Cars"": Reddit Discourse on Artificial Intelligence Chatbots and Sexual Technologies"" . Socius: Sociological Research for a Dynamic World . 10 23780231241259627. doi : 10.1177/23780231241259627 . ISSN 2378-0231 ."
+ol,"↑ Mania, Karolina (2024). ""Legal Protection of Revenge and Deepfake Porn Victims in the European Union: Findings from a Comparative Legal Study"" . Trauma, Violence, & Abuse . 25 (1): 117– 129. doi : 10.1177/15248380221143772 . PMID 36565267 ."
+ol,"↑ Singh, Suyesha; Nambiar, Vaishnavi (2024). ""Role of Artificial Intelligence in the Prevention of Online Child Sexual Abuse: A Systematic Review of Literature"". Journal of Applied Security Research . 19 (4): 586– 627. doi : 10.1080/19361610.2024.2331885 ."
+ol,"↑ Razi, Afsaneh; Kim, Seunghyun; Alsoubai, Ashwaq; Stringhini, Gianluca; Solorio, Thamar; De Choudhury, Munmun ; Wisniewski, Pamela J. (13 October 2021). ""A Human-Centered Systematic Literature Review of the Computational Approaches for Online Sexual Risk Detection"". Proceedings of the ACM on Human-Computer Interaction . 5 (CSCW2): 1– 38. doi : 10.1145/3479609 ."
+ol,"↑ Ransbotham, Sam; Kiron, David; Gerbert, Philipp; Reeves, Martin (6 September 2017). ""Reshaping Business With Artificial Intelligence"" . MIT Sloan Management Review . Archived from the original on 13 February 2024."
+ol,"↑ Sun, Yuran; Zhao, Xilei; Lovreglio, Ruggiero; Kuligowski, Erica (2024). ""AI for large-scale evacuation modeling: Promises and challenges"". Interpretable Machine Learning for the Analysis, Design, Assessment, and Informed Decision Making for Civil Infrastructure . pp. 185– 204. doi : 10.1016/B978-0-12-824073-1.00014-9 . ISBN 978-0-12-824073-1 ."
+ol,"↑ Gomaa, Islam; Adelzadeh, Masoud; Gwynne, Steven; Spencer, Bruce; Ko, Yoon; Bénichou, Noureddine; Ma, Chunyun; Elsagan, Nour; Duong, Dana; Zalok, Ehab; Kinateder, Max (1 November 2021). ""A Framework for Intelligent Fire Detection and Evacuation System"". Fire Technology . 57 (6): 3179– 3185. doi : 10.1007/s10694-021-01157-3 ."
+ol,"↑ Zhao, Xilei; Lovreglio, Ruggiero; Nilsson, Daniel (1 May 2020). ""Modelling and interpreting pre-evacuation decision-making using machine learning"". Automation in Construction . 113 103140. doi : 10.1016/j.autcon.2020.103140 . hdl : 10179/17315 ."
+ol,"↑ ""India's latest election embraced AI technology. Here are some ways it was used constructively"" . PBS News . 12 June 2024. Archived from the original on 17 September 2024 . Retrieved 28 October 2024 ."
+ol,"↑ ""AI Hallucination Cases"" . damiencharlotin.com . Damien Charlotin . Retrieved 21 April 2026 ."
+ol,"↑ Gorelick, Evan (7 November 2025). ""Vigilante Lawyers Expose the Rising Tide of A.I. Slop in Court Filings"" . The New York Times . ISSN 0362-4331 . Retrieved 12 May 2026 ."
+ol,"↑ Lichtenberg, Nick. ""Even as hallucinations show up in legal filings, Big Law goes all in on AI with new Anthropic release"" . Fortune . Retrieved 12 May 2026 ."
+ol,"↑ Wang, Echo; Vinn, Milana; Sakoui, Anousha; Wang, Echo; Vinn, Milana (22 December 2026). ""Megadeals to drive global M&A surge into 2027, bankers say"" . Reuters . Retrieved 23 December 2026 ."
+ol,"↑ Müller, Vincent C. (30 April 2020). ""Ethics of Artificial Intelligence and Robotics"" . Stanford Encyclopedia of Philosophy Archive . Archived from the original on 5 October 2024 . Retrieved 5 October 2024 ."
+ol,↑ Simonite (2016) .
+ol,"↑ Russell & Norvig (2021) , p. 987."
+ol,"↑ ""Assessing potential future artificial intelligence risks, benefits and policy imperatives"" . OECD . 14 November 2024 . Retrieved 1 August 2025 ."
+ol,↑ Laskowski (2023) .
+ol,"↑ Kennedy, Brian (22 September 2026). ""Americans' views of data centers have turned more negative"" . Pew Research Center . Retrieved 24 November 2026 ."
+ol,"↑ Conesa, Elsa; Dieterich, Carole; Ducourtieux, Cécile; Hivert, Anne-Françoise; Bars, Stéphanie Le; Mesmer, Philippe; Radisson, Hippolyte; Thibault, Harold (22 November 2026). ""Opposition to data centers grows worldwide, from India to Chile, via Ireland and Japan"" . Le Monde (in French). ISSN 1950-6244 . Retrieved 24 November 2026 ."
+ol,"↑ Sherlock, Ruth (16 November 2026). ""How the movement against data centers has gone global"" . NPR . Retrieved 24 November 2026 ."
+ol,"↑ Milmo, Dan (5 November 2026). ""Activists across Europe prepare two days of protests against datacentres"" . The Guardian . Retrieved 24 November 2026 ."
+ol,↑ GAO (2022) .
+ol,↑ Valinsky (2019) .
+ol,"↑ Russell & Norvig (2021) , p. 991."
+ol,"↑ Russell & Norvig (2021) , pp. 991–992."
+ol,"↑ Christian (2020) , p. 63."
+ol,↑ Vincent (2022) .
+ol,"↑ Kopel, Matthew. ""Copyright Services: Fair Use"" . Cornell University Library . Archived from the original on 26 September 2024 . Retrieved 26 April 2024 ."
+ol,"↑ Burgess, Matt. ""How to Stop Your Data From Being Used to Train AI"" . Wired . ISSN 1059-1028 . Archived from the original on 3 October 2024 . Retrieved 26 April 2024 ."
+ol,"↑ ""Exclusive: Multiple AI companies bypassing web standard to scrape publisher sites, licensing firm says"" . Reuters . Archived from the original on 10 November 2024 . Retrieved 13 November 2025 ."
+ol,"↑ Shilov, Anton (21 June 2024). ""Several AI companies said to be ignoring robots dot txt exclusion, scraping content without permission: report"" . Tom's Hardware . Retrieved 13 November 2025 ."
+ol,↑ Reisner (2023) .
+ol,↑ Alter & Harris (2023) .
+ol,"↑ ""Getting the Innovation Ecosystem Ready for AI. An IP policy toolkit"" (PDF) . WIPO ."
+ol,"↑ Hammond, George (27 December 2023). ""Big Tech is spending more than VC firms on AI startups"" . Ars Technica . Archived from the original on 10 January 2024."
+ol,"↑ Wong, Matteo (24 October 2023). ""The Future of AI Is GOMA"" . The Atlantic . Archived from the original on 5 January 2024."
+ol,"↑ ""Big tech and the pursuit of AI dominance"" . The Economist . 26 March 2023. Archived from the original on 29 December 2023."
+ol,"↑ Fung, Brian (19 December 2023). ""Where the battle to dominate AI may be won"" . CNN Business . Archived from the original on 13 January 2024."
+ol,"↑ Metz, Cade (5 July 2023). ""In the Age of A.I., Tech's Little Guys Need Big Friends"" . The New York Times . Archived from the original on 8 July 2024 . Retrieved 5 October 2024 ."
+ol,"↑ ""AI carries ongoing stock market rally, renewing bubble concerns"" . S&P Global . 2 July 2024 . Retrieved 25 August 2026 ."
+ol,"↑ Korinek, Anton; Vipra, Jai (2025). ""Concentrating intelligence: scaling and market structure in artificial intelligence"" . Economic Policy . 40 (121): 225– 256. doi : 10.1093/epolic/eiae057 . ISSN 0266-4658 . Retrieved 13 September 2026 ."
+ol,"↑ Canepa, Francesco; Saphir, Ann; Kihara, Leika; Saphir, Ann (22 December 2026). ""Inflation, AI and debt will test central bankers' mettle in 2027"" . Reuters . Retrieved 22 December 2026 ."
+ol,"↑ Bhattarai, Abha; Lerman, Rachel (25 December 2025). ""10 charts that show where the economy is heading / 3. AI related investments"" . The Washington Post . Source: MSCI"
+ol,"↑ Coren, Michael (24 March 2026). ""How to get Big Tech to pay your energy bills"" . The Washington Post ."
+ol,"↑ ""Electricity 2024 – Analysis and Forecast to 2026"" . IEA . 24 January 2024 . Retrieved 13 July 2024 ."
+ol,"↑ Calvert, Brian (28 March 2024). ""AI already uses as much energy as a small country. It's only the beginning"" . Vox . New York, New York. Archived from the original on 3 July 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Halper, Evan; O'Donovan, Caroline (21 June 2024). ""AI is exhausting the power grid. Tech firms are seeking a miracle solution"" . The Washington Post ."
+ol,"↑ Davenport, Carly. ""AI Data Centers and the Coming YS Power Demand Surge"" (PDF) . Goldman Sachs . Archived from the original (PDF) on 26 July 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Ryan, Carol (12 April 2024). ""Energy-Guzzling AI Is Also the Future of Energy Savings"" . The Wall Street Journal . Dow Jones."
+ol,"↑ Hiller, Jennifer (1 July 2024). ""Tech Industry Wants to Lock Up Nuclear Power for AI"" . The Wall Street Journal . Dow Jones. Archived from the original on 5 October 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Halper, Evan (20 September 2024). ""Microsoft deal would reopen Three Mile Island nuclear plant to power AI"" . The Washington Post ."
+ol,"↑ Hiller, Jennifer (20 September 2024). ""Three Mile Island's Nuclear Plant to Reopen, Help Power Microsoft's AI Centers"" . The Wall Street Journal . Dow Jones. Archived from the original on 5 October 2024 . Retrieved 5 October 2024 ."
+ol,"1 2 3 Niva Yadav (19 August 2024). ""Taiwan to stop large data centers in the North, cites insufficient power"" . DatacenterDynamics. Archived from the original on 8 November 2024 . Retrieved 7 November 2024 ."
+ol,"↑ Mochizuki, Takashi; Oda, Shoko (18 October 2024). ""エヌビディア出資の日本企業、原発近くでΑIデータセンター新設検討"" . Bloomberg (in Japanese). Archived from the original on 8 November 2024 . Retrieved 7 November 2024 ."
+ol,"1 2 Malik, Naureen S. and Wade, Will (5 November 2024). ""Nuclear-Hungry AI Campuses Need New Plan to Find Power Fast"" . Bloomberg."
+ol,"↑ ""Energy and AI Executive summary"" . International Energy Agency . Retrieved 10 April 2025 ."
+ol,↑ Nicas (2018) .
+ol,"↑ Rainie, Lee; Keeter, Scott; Perrin, Andrew (22 July 2019). ""Trust and Distrust in America"" . Pew Research Center . Archived from the original on 22 February 2024."
+ol,"↑ Kosoff, Maya (8 February 2018). ""YouTube Struggles to Contain Its Conspiracy Problem"" . Vanity Fair . Retrieved 10 April 2025 ."
+ol,"↑ Berry, David M. (19 March 2025). ""Synthetic media and computational capitalism: towards a critical theory of artificial intelligence"". AI & Society . 40 (7): 5257– 5269. doi : 10.1007/s00146-025-02265-2 . ISSN 1435-5655 ."
+ol,"↑ ""Unreal: A quantum leap in AI video"" . The Week . 17 June 2025 . Retrieved 20 June 2025 ."
+ol,"↑ Snow, Jackie (16 June 2025). ""AI video is getting real. Beware what comes next"" . Quartz . Retrieved 20 June 2025 ."
+ol,"↑ Chow, Andrew R.; Perrigo, Billy (3 June 2025). ""Google's New AI Tool Generates Convincing Deepfakes of Riots, Conflict, and Election Fraud"" . Time . Retrieved 20 June 2025 ."
+ol,↑ Williams (2023) .
+ol,↑ Samoilenko & Suvorova (2023) .
+ol,↑ Taylor & Hern (2023) .
+ol,"↑ Lin, Hause; Czarnek, Gabriela; Lewis, Benjamin; White, Joshua P.; Berinsky, Adam J.; Costello, Thomas; Pennycook, Gordon; Rand, David G. (2025). ""Persuading voters using human–artificial intelligence dialogues"" . Nature . 648 (8093): 394– 401. Bibcode : 2025Natur.648..394L . doi : 10.1038/s41586-025-09771-9 . PMID 41345316 ."
+ol,"↑ ""To fight AI, we need 'personhood credentials,' say AI firms"" . The Register . 3 September 2024. Archived from the original on 24 April 2025 . Retrieved 9 May 2025 ."
+ol,"1 2 Samuel, Sigal (19 April 2022). ""Why it's so damn hard to make AI fair and unbiased"" . Vox . Archived from the original on 5 October 2024 . Retrieved 24 July 2024 ."
+ol,1 2 Rose (2023) .
+ol,↑ CNA (2019) .
+ol,"↑ Mazeika, Mantas; Yin, Xuwang; Tamirisa, Rishub; Lim, Jaehyuk; Lee, Bruce W.; Ren, Richard; Phan, Long; Mu, Norman; Khoja, Adam (2025), Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs , Figure 16, arXiv : 2502.08640"
+ol,"↑ Goffrey (2008) , p. 17."
+ol,"↑ Berdahl et al. (2023) ; Goffrey (2008 , p. 17) ; Rose (2023) ; Russell & Norvig (2021 , p. 995)"
+ol,"↑ Christian (2020) , p. 25."
+ol,"1 2 Russell & Norvig (2021) , p. 995."
+ol,↑ Grant & Hill (2023) .
+ol,↑ Larson & Angwin (2016) .
+ol,"↑ Christian (2020) , p. 67–70."
+ol,"↑ Christian (2020 , pp. 67–70) ; Russell & Norvig (2021 , pp. 993–994)"
+ol,"↑ Russell & Norvig (2021 , p. 995) ; Lipartito (2011 , p. 36) ; Goodman & Flaxman (2017 , p. 6) ; Christian (2020 , pp. 39–40, 65)"
+ol,"↑ Quoted in Christian (2020 , p. 65) ."
+ol,"↑ Russell & Norvig (2021 , p. 994) ; Christian (2020 , pp. 40, 80–81)"
+ol,"↑ Quoted in Christian (2020 , p. 80)"
+ol,"↑ Hundt, Andrew; Agnew, William; Zeng, Vicky; Kacianka, Severin; Gombolay, Matthew (21–24 June 2022). ""Robots Enact Malignant Stereotypes"" . Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency (FAccT '22) . Seoul, South Korea: Association for Computing Machinery. doi : 10.1145/3531146.3533138 ."
+ol,"↑ For accessible summaries, see the Georgia Tech release and ScienceDaily coverage of the study's findings. ""Flawed AI Makes Robots Racist, Sexist"" . Georgia Tech Research News . 23 June 2022."
+ol,"↑ ""Robots turn racist and sexist with flawed AI, study finds"" . ScienceDaily . 21 June 2022."
+ol,↑ Sample (2017) .
+ol,"↑ ""Black Box"" . AI Ethics Lab, Rutgers University . In the ethics of artificial intelligence, a 'black box' refers to an AI system whose internal workings are opaque or not understandable to users and observers."
+ol,"↑ Christian (2020) , p. 110."
+ol,"↑ Christian (2020) , pp. 88–91."
+ol,"↑ Christian (2020 , p. 83) ; Russell & Norvig (2021 , p. 997)"
+ol,"↑ Christian (2020) , p. 91."
+ol,"↑ Christian (2020) , p. 83."
+ol,↑ Verma (2021) .
+ol,↑ Rothman (2020) .
+ol,"↑ Christian (2020) , pp. 105–108."
+ol,"↑ Christian (2020) , pp. 108–112."
+ol,"↑ Ropek, Lucas (21 May 2024). ""New Anthropic Research Sheds Light on AI's 'Black Box' "" . Gizmodo . Archived from the original on 5 October 2024 . Retrieved 23 May 2024 ."
+ol,↑ Urbina et al. (2022) .
+ol,"↑ Stanger, Allison; Kraus, Jakub; Lim, Woojin; Millman-Perlah, Georgia; Schroeder, Mitchell (29 July 2024). ""Terra Incognita: The Governance of Artificial Intelligence in Global Perspective"" . Annual Review of Political Science . 27 (1): 445– 465. doi : 10.1146/annurev-polisci-041322-042247 . ISSN 1094-2939 . Retrieved 12 September 2026 ."
+ol,"↑ Coeckelbergh, Mark (2026). ""Technofascism: AI, Big Tech, and the new authoritarianism"" . AI & Society . 41 (5): 5163– 5176. doi : 10.1007/s00146-026-02862-9 . ISSN 0951-5666 . Retrieved 12 September 2026 ."
+ol,↑ Harari (2018) .
+ol,"↑ Buckley, Chris; Mozur, Paul (22 May 2019). ""How China Uses High-Tech Surveillance to Subdue Minorities"" . The New York Times . Archived from the original on 25 November 2019 . Retrieved 2 July 2019 ."
+ol,"↑ Whittaker, Zack (3 May 2019). ""Security lapse exposed a Chinese smart city surveillance system"" . TechCrunch . Archived from the original on 7 March 2021 . Retrieved 14 September 2020 ."
+ol,↑ McGaughey (2022) .
+ol,"↑ ""Automation and anxiety"" . The Economist . 9 May 2015. Archived from the original on 12 January 2018 . Retrieved 13 January 2018 ."
+ol,↑ Mahdawi (2017) ; Thompson (2014)
+ol,"↑ Ma, Jason (5 July 2025). ""Ford CEO Jim Farley warns AI will wipe out half of white-collar jobs, but the 'essential economy' has a huge shortage of workers"" . Fortune . Retrieved 21 October 2025 ."
+ol,"↑ ""Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence"" . Stanford Digital Economy Lab . 2026 . Retrieved 6 March 2026 ."
+ol,"↑ Zhou, Viola (11 April 2023). ""AI is already taking video game illustrators' jobs in China"" . Rest of World . Archived from the original on 21 February 2024 . Retrieved 17 August 2023 ."
+ol,"↑ Carter, Justin (11 April 2023). ""China's game art industry reportedly decimated by growing AI use"" . Game Developer . Archived from the original on 17 August 2023 . Retrieved 17 August 2023 ."
+ol,"↑ Anand, Nupur; Anand, Nupur (14 October 2026). ""Wall Street firms tie bonuses, promotions to AI skills, survey finds"" . Reuters . Retrieved 14 October 2026 ."
+ol,"↑ Kühne, Rinaldo; Peter, Jochen (2023). ""Anthropomorphism in human–robot interactions: a multidimensional conceptualization"". Communication Theory . 33 (1): 42– 52. doi : 10.1093/ct/qtac020 ."
+ol,"↑ Reeves, Byron; Nass, Clifford (1996). The Media Equation: How People Treat Computers, Television, and New Media Like Real People and Places . New York: Cambridge University Press. ISBN 978-1-57586-053-4 ."
+ol,"↑ Nass, Clifford; Moon, Youngme (2000). ""Machines and mindlessness: Social responses to computers"". Journal of Social Issues . 56 (1): 81– 103. doi : 10.1111/0022-4537.00153 ."
+ol,"↑ Salles, Arleen; Evers, Kathinka; Farisco, Michele (2020). ""Anthropomorphism in AI"" . AJOB Neuroscience . 2020 Vol 11 (2): 88– 95. doi : 10.1080/21507740.2020.1740350 . PMID 32228388 . An additional concern is that socialization with entities that are not truly social, even if designed to offer new tools for enriching users' emotional life and even if beneficial in some specific cases (for example, when enhancing the well-being of those who would otherwise be social outcasts) is not truly meaningful and it can only limitedly replace the richness of human interactions.... Another common objection to anthropomorphism by design is that it is deceptive insofar as it would appear that in order to meet specific, e.g. emotional or social needs, AI must actually ""fool"" users by making them believe that they have the capacity to engage emotionally"
+ol,"↑ Jargon, Julie (4 March 2026). ""Gemini Said They Could Only Be Together if He Killed Himself. Soon, He Was Dead"" . The Wall Street Journal . Retrieved 27 March 2026 ."
+ol,"↑ Watwe, Shweta (15 October 2025). ""AI Chatbot Suits Open New Frontier in Debate Over Online Speech"" . Bloomberg Law . Retrieved 27 March 2026 ."
+ol,"↑ Russell & Norvig (2021) , p. 989."
+ol,"1 2 Russell & Norvig (2021) , pp. 987–990."
+ol,"↑ Russell & Norvig (2021) , p. 988."
+ol,↑ Robitzski (2018) ; Sainato (2015)
+ol,↑ Cellan-Jones (2014) .
+ol,"↑ Russell & Norvig 2021 , p. 1001."
+ol,"↑ Bostrom (2014) , p. 109."
+ol,"↑ Russell (2019) , p. 141."
+ol,"↑ Bostrom (2014) , pp. 120–125."
+ol,↑ Bostrom (2015) .
+ol,↑ Harari (2023) .
+ol,↑ Stewart (2025) .
+ol,↑ Müller & Bostrom (2014) .
+ol,"↑ Leaders' concerns about the existential risks of AI around 2015: Rawlinson (2015) , Holley (2015) , Gibbs (2014) , Sainato (2015)"
+ol,"↑ "" ""Godfather of artificial intelligence"" talks impact and potential of new AI"" . CBS News . 25 March 2023. Archived from the original on 28 March 2023 . Retrieved 28 March 2023 ."
+ol,"↑ Pittis, Don (4 May 2023). ""Canadian artificial intelligence leader Geoffrey Hinton piles on fears of computer takeover"" . CBC . Archived from the original on 7 July 2024 . Retrieved 5 October 2024 ."
+ol,"↑ "" '50–50 chance' that AI outsmarts humanity, Geoffrey Hinton says"" . Bloomberg BNN . 14 June 2024. Archived from the original on 14 June 2024 . Retrieved 6 July 2024 ."
+ol,↑ Valance (2023) .
+ol,"↑ Taylor, Josh (7 May 2023). ""Rise of artificial intelligence is inevitable but should not be feared, 'father of AI' says"" . The Guardian . Archived from the original on 23 October 2023 . Retrieved 26 May 2023 ."
+ol,"↑ Colton, Emma (7 May 2023). "" 'Father of AI' says tech fears misplaced: 'You cannot stop it' "" . Fox News . Archived from the original on 26 May 2023 . Retrieved 26 May 2023 ."
+ol,"↑ Jones, Hessie (23 May 2023). ""Juergen Schmidhuber, Renowned 'Father Of Modern AI,' Says His Life's Work Won't Lead To Dystopia"" . Forbes . Archived from the original on 26 May 2023 . Retrieved 26 May 2023 ."
+ol,"↑ McMorrow, Ryan (19 December 2023). ""Andrew Ng: 'Do we think the world is better off with more or less intelligence?' "" . Financial Times . Archived from the original on 25 January 2024 . Retrieved 30 December 2023 ."
+ol,"↑ Heaven, Will Douglas (2 May 2023). ""Geoffrey Hinton tells us why he's now scared of the tech he helped build"" . MIT Technology Review . Ideas AI. Archived from the original on 2 May 2023 . Retrieved 4 January 2026 ."
+ol,"↑ Levy, Steven (22 December 2023). ""How Not to Be Stupid About AI, With Yann LeCun"" . Wired . Archived from the original on 28 December 2023 . Retrieved 30 December 2023 ."
+ol,"↑ Arguments that AI is not an imminent risk: Brooks (2014) , Geist (2015) , Madrigal (2015) , Lee (2014)"
+ol,"1 2 Christian (2020) , pp. 67, 73."
+ol,"↑ Jecker, Nancy S.; Atuire, Caesar Alimsinya; Bélisle-Pipon, Jean-Christophe; Ravitsky, Vardit; Ho, Anita (2024). ""AI and the falling sky: interrogating X-Risk"" . Journal of Medical Ethics . 50 (12): 811– 817. doi : 10.1136/jme-2023-109702 . ISSN 0306-6800 . PMC 11671976 . PMID 38575195 ."
+ol,"↑ Booth, Robert; Milmo, Dan; Down, Aisha (15 September 2026). ""Could AI really wipe out humanity – six experts spell out the risks"" . The Guardian . ISSN 0261-3077 . Retrieved 15 October 2026 ."
+ol,"↑ Isaac, Mike; Conger, Kate (12 September 2026). ""Inside the Snowballing Conversations at A.I. Companies About a Doomsday"" . The New York Times . ISSN 0362-4331 . Retrieved 15 October 2026 ."
+ol,↑ Yudkowsky (2008) .
+ol,1 2 Anderson & Anderson (2011) .
+ol,↑ AAAI (2014) .
+ol,"↑ Egan, Matt (14 August 2025). ""The ""godfather of AI"" reveals the only way humanity can survive the superintelligent AI"" . Business Tech. CNN . Retrieved 10 September 2026 ."
+ol,"↑ Hinton, Jeffrey (11 December 2025). ""AI Is the Next Industrial Revolution"" . Ideas AI. Time . Retrieved 10 September 2026 ."
+ol,↑ Wallach (2010) .
+ol,"↑ Russell (2019) , p. 173."
+ol,"↑ Stewart, Ashley; Melton, Monica. ""Hugging Face CEO says he's focused on building a 'sustainable model' for the $4.5 billion open-source-AI startup"" . Business Insider . Archived from the original on 25 September 2024 . Retrieved 14 April 2024 ."
+ol,"↑ Wiggers, Kyle (9 April 2024). ""Google open sources tools to support AI model development"" . TechCrunch . Archived from the original on 10 September 2024 . Retrieved 14 April 2024 ."
+ol,"↑ Heaven, Will Douglas (12 May 2023). ""The open-source AI boom is built on Big Tech's handouts. How long will it last?"" . MIT Technology Review . Archived from the original on 12 May 2023 . Retrieved 14 April 2024 ."
+ol,"↑ Brodsky, Sascha (19 December 2023). ""Mistral AI's New Language Model Aims for Open Source Supremacy"" . AI Business . Archived from the original on 5 September 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Edwards, Benj (22 February 2024). ""Stability announces Stable Diffusion 3, a next-gen AI image generator"" . Ars Technica . Archived from the original on 5 October 2024 . Retrieved 14 April 2024 ."
+ol,"↑ Marshall, Matt (29 January 2024). ""How enterprises are using open source LLMs: 16 examples"" . VentureBeat . Archived from the original on 26 September 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Piper, Kelsey (2 February 2024). ""Should we make our most powerful AI models open source to all?"" . Vox . Archived from the original on 5 October 2024 . Retrieved 14 April 2024 ."
+ol,"↑ Alan Turing Institute (2019). ""Understanding artificial intelligence ethics and safety"" (PDF) . Archived (PDF) from the original on 11 September 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Alan Turing Institute (2023). ""AI Ethics and Governance in Practice"" (PDF) . Archived (PDF) from the original on 11 September 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Floridi, Luciano; Cowls, Josh (23 June 2019). ""A Unified Framework of Five Principles for AI in Society"" . Harvard Data Science Review . 1 (1). doi : 10.1162/99608f92.8cd550d1 ."
+ol,"↑ Buruk, Banu; Ekmekci, Perihan Elif; Arda, Berna (1 September 2020). ""A critical perspective on guidelines for responsible and trustworthy artificial intelligence"". Medicine, Health Care and Philosophy . 23 (3): 387– 399. doi : 10.1007/s11019-020-09948-1 . PMID 32236794 ."
+ol,"↑ Kamila, Manoj Kumar; Jasrotia, Sahil Singh (1 January 2023). ""Ethical issues in the development of artificial intelligence: recognizing the risks"". International Journal of Ethics and Systems . 41 (ahead-of-print): 45– 63. doi : 10.1108/IJOES-05-2023-0107 ."
+ol,"↑ Regulation of AI to mitigate risks: Berryhill et al. (2019) , Barfield & Pagallo (2018) , Iphofen & Kritikos (2019) , Wirtz, Weyerer & Geyer (2018) , Buiten (2019)"
+ol,↑ Law Library of Congress (U.S.). Global Legal Research Directorate (2019) .
+ol,1 2 Vincent (2023) .
+ol,↑ Stanford University (2023) .
+ol,1 2 3 4 UNESCO (2021) .
+ol,↑ Kissinger (2021) .
+ol,"↑ Altman, Brockman & Sutskever (2023) ."
+ol,"↑ n.a. (25 October 2023). ""UN Announces Advisory Body on Artificial Intelligence"" . Voice of America . Archived from the original on 18 September 2024 . Retrieved 5 October 2024 ."
+ol,"↑ Milmo, Dan (3 November 2023). ""Hope or Horror? The great AI debate dividing its pioneers"". The Guardian Weekly . pp. 10– 12."
+ol,"↑ ""The Bletchley Declaration by Countries Attending the AI Safety Summit, 1–2 November 2023"" . GOV.UK . 1 November 2023. Archived from the original on 1 November 2023 . Retrieved 2 November 2023 ."
+ol,"↑ ""Countries agree to safe and responsible development of frontier AI in landmark Bletchley Declaration"" . GOV.UK (Press release). Archived from the original on 1 November 2023 . Retrieved 1 November 2023 ."
+ol,"↑ ""Second global AI summit secures safety commitments from companies"" . Reuters. 21 May 2024 . Retrieved 23 May 2024 ."
+ol,"↑ ""Frontier AI Safety Commitments, AI Seoul Summit 2024"" . gov.uk. 21 May 2024. Archived from the original on 23 May 2024 . Retrieved 23 May 2024 ."
+ol,"↑ ""AI Safety Institute releases new AI safety evaluations platform"" . UK Government. 10 May 2024. Archived from the original on 5 October 2024 . Retrieved 14 May 2024 ."
+ol,"↑ ""AI Act enters into force"" . European Commission . Retrieved 11 August 2025 ."
+ol,"↑ ""Council of Europe opens first ever global treaty on AI for signature"" . Council of Europe . 5 September 2024. Archived from the original on 17 September 2024 . Retrieved 17 September 2024 ."
+ol,"↑ ""UN launches independent scientific panel on artificial intelligence"" . UN News . 3 March 2026 . Retrieved 7 March 2026 ."
+ol,↑ Edwards (2023) .
+ol,↑ Kasperowicz (2023) .
+ol,↑ Fox News (2023) .
+ol,"↑ Kamisar, Ben; Bowman, Bridget (6 September 2026). ""Poll: A polarized America unites behind deep concerns about AI"" . NBC News . Retrieved 6 September 2026 ."
+ol,"↑ McClain, Colleen; Park, Eugenie (2026). ""Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs"" . Pew Research Center . Retrieved 13 September 2026 ."
+ol,"↑ McClain, Colleen; Kennedy, Brian; Gottfried, Jeffrey; Anderson, Monica; Pasquini, Giancarlo (2025). ""2. Views of risks, opportunities and regulation of AI"" . Pew Research Center . Retrieved 13 September 2026 ."
+ol,"1 2 Buntz, Brian (3 November 2024). ""Quality vs. quantity: US and China chart different paths in global AI patent race in 2024 / Geographical breakdown of AI patents in 2024"" . Research & Development World . R&D World. Archived from the original on 9 December 2024."
+ol,"1 2 Russell & Norvig 2021 , p. 9."
+ol,"1 2 3 Copeland, J., ed. (2004). The Essential Turing: the ideas that gave birth to the computer age . Oxford, England: Clarendon Press. ISBN 0-1982-5079-7 ."
+ol,"↑ ""Google books ngram"" . Archived from the original on 5 October 2024 . Retrieved 5 October 2024 ."
+ol,"↑ AI's immediate precursors: McCorduck (2004 , pp. 51–107) , Crevier (1993 , pp. 27–32) , Russell & Norvig (2021 , pp. 8–17) , Moravec (1988 , p. 3)"
+ol,"1 2 3 Russell & Norvig (2021) , p. 17."
+ol,"1 2 Turing's original publication of the Turing test in "" Computing machinery and intelligence "": Turing (1950) , Historical influence and philosophical implications: Haugeland (1985 , pp. 6–9) , Crevier (1993 , p. 24) , McCorduck (2004 , pp. 70–71) , Russell & Norvig (2021 , pp. 2, 984)"
+ol,"↑ Crevier (1993) , pp. 47–49."
+ol,"↑ Russell & Norvig (2003) , p. 17."
+ol,"↑ Russell & Norvig (2003) , p. 18."
+ol,"↑ Newquist (1994) , pp. 86–86."
+ol,"↑ Simon (1965 , p. 96) quoted in Crevier (1993 , p. 109)"
+ol,"↑ Minsky (1967 , p. 2) quoted in Crevier (1993 , p. 109)"
+ol,"↑ Russell & Norvig (2021) , p. 21."
+ol,↑ Lighthill (1973) .
+ol,"↑ NRC 1999 , pp. 212–213."
+ol,"↑ Russell & Norvig (2021) , p. 22."
+ol,"↑ Expert systems : Russell & Norvig (2021 , pp. 23, 292) , Luger & Stubblefield (2004 , pp. 227–331) , Nilsson (1998 , chpt. 17.4) , McCorduck (2004 , pp. 327–335, 434–435) , Crevier (1993 , pp. 145–162, 197–203) , Newquist (1994 , pp. 155–183)"
+ol,"↑ Russell & Norvig (2021) , p. 24."
+ol,"↑ Nilsson (1998) , p. 7."
+ol,"↑ McCorduck (2004) , pp. 454–462."
+ol,↑ Moravec (1988) .
+ol,1 2 Brooks (1990) .
+ol,"↑ Developmental robotics : Weng et al. (2001) , Lungarella et al. (2003) , Asada et al. (2009) , Oudeyer (2010)"
+ol,"↑ Russell & Norvig (2021) , p. 25."
+ol,"↑ Crevier (1993 , pp. 214–215) , Russell & Norvig (2021 , pp. 24, 26)"
+ol,"↑ Russell & Norvig (2021) , p. 26."
+ol,"↑ Formal and narrow methods adopted in the 1990s: Russell & Norvig (2021 , pp. 24–26) , McCorduck (2004 , pp. 486–487)"
+ol,"↑ AI widely used in the late 1990s: Kurzweil (2005 , p. 265) , NRC (1999 , pp. 216–222) , Newquist (1994 , pp. 189–201)"
+ol,↑ Wong (2023) .
+ol,"↑ Big data, computer power and deep learning: Russell & Norvig 2021 , pp. 27, 786 ; Hinton & Stewart 2025 , 38:51-38:08, esp. 35:46 and 38:06 ; Christian 2020 , p. 22 ."
+ol,"1 2 3 4 5 6 7 8 Russell & Norvig (2021) , p. 785."
+ol,"1 2 Schmidhuber (2022) , sect. 5."
+ol,"↑ Schmidhuber (2022) , sect. 6."
+ol,"1 2 3 Schmidhuber (2022) , sect. 7."
+ol,"↑ Schmidhuber (2022) , sect. 8."
+ol,"↑ Rumelhart, Hinton & Williams (1986) ."
+ol,"↑ Russell & Norvig (2021) , pp. 14, 27."
+ol,"↑ Christian (2020) , p. 21-22."
+ol,1 2 3 Clark (2015b) .
+ol,"↑ Big data : Russell & Norvig (2021 , p. 26)"
+ol,"↑ Hinton & Stewart (2025) , 38:06."
+ol,"↑ Apidianaki, Marianna (2023). ""From Word Types to Tokens and Back: A Survey of Approaches to Word Meaning Representation and Interpretation"" . Computational Linguistics . 49 (2). MIT Press: 465– 523. doi : 10.1162/coli_a_00474 ."
+ol,"↑ LeCun, Yann; Bengio, Yoshua; Hinton, Geoffrey (2015). ""Deep learning"" . Nature . 521 (7553): 436– 444. Bibcode : 2015Natur.521..436L . doi : 10.1038/nature14539 . PMID 26017442 ."
+ol,"↑ Sagar, Ram (3 June 2020). ""OpenAI Releases GPT-3, The Largest Model So Far"" . Analytics India Magazine . Archived from the original on 4 August 2020 . Retrieved 15 March 2023 ."
+ol,"↑ Milmo, Dan (2 February 2023). ""ChatGPT reaches 100 million users two months after launch"" . The Guardian . ISSN 0261-3077 . Archived from the original on 3 February 2023 . Retrieved 31 December 2024 ."
+ol,"↑ Gorichanaz, Tim (29 November 2023). ""ChatGPT turns 1: AI chatbot's success says as much about humans as technology"" . The Conversation . Archived from the original on 31 December 2024 . Retrieved 31 December 2024 ."
+ol,↑ DiFeliciantonio (2023) .
+ol,↑ Goswami (2023) .
+ol,"↑ ""Nearly 1 in 4 new startups is an AI company"" . PitchBook . 24 December 2024 . Retrieved 3 January 2025 ."
+ol,"↑ Grayling, Anthony; Ball, Brian (1 August 2024). ""Philosophy is crucial in the age of AI"" . The Conversation . Archived from the original on 5 October 2024 . Retrieved 4 October 2024 ."
+ol,"1 2 Jarow, Oshan (15 June 2024). ""Will AI ever become conscious? It depends on how you think about biology"" . Vox . Archived from the original on 21 September 2024 . Retrieved 4 October 2024 ."
+ol,"↑ McCarthy, John. ""The Philosophy of AI and the AI of Philosophy"" . jmc.stanford.edu . Archived from the original on 23 October 2018 . Retrieved 3 October 2024 ."
+ol,"↑ Warwick, Kevin; Shah, Huma (2016). ""Passing the Turing Test Does Not Mean the End of Humanity"" . Cognitive Computation . 8 (3): 409– 419. doi : 10.1007/s12559-015-9372-6 . ISSN 1866-9956 . PMC 4867147 . PMID 27257441 ."
+ol,"↑ Turing (1950) , Under ""The Argument from Consciousness""."
+ol,"↑ Kirk-Giannini, Cameron Domenico; Goldstein, Simon (16 October 2023). ""AI is closer than ever to passing the Turing test for 'intelligence'. What happens when it does?"" . The Conversation . Archived from the original on 25 September 2024 . Retrieved 17 August 2024 ."
+ol,"↑ Russell & Norvig (2021) , p. 3."
+ol,↑ Maker (2006) .
+ol,↑ McCarthy (1999) .
+ol,↑ Minsky (1986) .
+ol,"↑ von Garrel, Jörg; Mayer, Jana (2024). ""Which features of AI-based tools are important for students? A choice-based conjoint analysis"". Computers and Education: Artificial Intelligence . 7 100311. doi : 10.1016/j.caeai.2024.100311 ."
+ol,"↑ Kaplan, Andreas; Haenlein, Michael (2019). ""Siri, Siri, in my hand: Who's the fairest in the land? On the interpretations, illustrations, and implications of artificial intelligence"". Business Horizons . 62 (1): 15– 25. doi : 10.1016/j.bushor.2018.08.004 ."
+ol,"↑ Samoili, Sofia; López Cobo, Montserrat; Delipetrev, Blagoj; Martínez-Plumed, Fernando; Gómez, Emilia; De Prato, Giuditta (2021). AI Watch: Defining Artificial Intelligence 2.0 (Report). European Commission, Joint Research Centre. p. 93. doi : 10.2760/019901 ."
+ol,"↑ Dwivedi, Yogesh K.; Hughes, Laurie; Ismagilova, Elvira; et al. (2021). ""Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy"". International Journal of Information Management . 57 101994. doi : 10.1016/j.ijinfomgt.2019.08.002 ."
+ol,"↑ Suchman, Lucy (2023). ""The uncontroversial 'thingness' of AI"" . Big Data & Society . 10 (2) 20539517231206794. doi : 10.1177/20539517231206794 ."
+ol,"↑ Rehak, Rainer (2025). ""AI Narrative Breakdown. A Critical Assessment of Power and Promise"". Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency . pp. 1250– 1260. doi : 10.1145/3715275.3732083 . ISBN 979-8-4007-1482-5 ."
+ol,"↑ Musser, George (1 September 2023). ""How AI Knows Things No One Told It"" . Scientific American . Retrieved 17 July 2025 ."
+ol,"↑ ""AI or BS? How to tell if a marketing tool really uses artificial intelligence"" . The Drum . 30 March 2023 . Retrieved 31 July 2024 ."
+ol,"↑ OECD (4 March 2024). ""Explanatory memorandum on the updated OECD definition of an AI system"" . OECD Artificial Intelligence Papers . OECD Publishing: 4– 5. doi : 10.1787/623da898-en ."
+ol,"↑ ""ISO/IEC 22989:2022"" . ISO . pp. 1–2 (Terms and definitions 3.1.4) . Retrieved 5 November 2026 ."
+ol,"↑ BS EN ISO/IEC 22989:2023: Information technology – Artificial intelligence – Artificial intelligence concepts and terminology , BSI British Standards, doi : 10.3403/30467396 ."
+ol,"↑ ""Regulation - EU - 2024/1689 - EN"" . EUR-Lex . Article 3 Definitions (1) . Retrieved 30 January 2026 ."
+ol,"↑ Tabassi, Elham (26 January 2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0) (Report). Gaithersburg, MD: National Institute of Standards and Technology (U.S.). p. 1. doi : 10.6028/nist.ai.100-1 ."
+ol,"↑ Nilsson (1983) , p. 10."
+ol,"↑ Haugeland (1985) , pp. 112–117."
+ol,"↑ Physical symbol system hypothesis: Newell & Simon (1976 , p. 116) Historical significance: McCorduck (2004 , p. 153) , Russell & Norvig (2021 , p. 19)"
+ol,"↑ Moravec's paradox : Moravec (1988 , pp. 15–16) , Minsky (1986 , p. 29) , Pinker (2007 , pp. 190–191)"
+ol,"↑ Dreyfus' critique of AI : Dreyfus (1972) , Dreyfus & Dreyfus (1986) Historical significance and philosophical implications: Crevier (1993 , pp. 120–132) , McCorduck (2004 , pp. 211–239) , Russell & Norvig (2021 , pp. 981–982) , Fearn (2007 , chpt. 3)"
+ol,"↑ Crevier (1993) , p. 125."
+ol,↑ Langley (2011) .
+ol,↑ Katz (2012) .
+ol,"↑ Neats vs. scruffies , the historic debate: McCorduck (2004 , pp. 421–424, 486–489) , Crevier (1993 , p. 168) , Nilsson (1983 , pp. 10–11) , Russell & Norvig (2021 , p. 24) A classic example of the ""scruffy"" approach to intelligence: Minsky (1986) A modern example of neat AI and its aspirations in the 21st century: Domingos (2015)"
+ol,"↑ Russell & Norvig (2021) , pp. 42."
+ol,↑ Pennachin & Goertzel (2007) .
+ol,1 2 Roberts (2016) .
+ol,"↑ Russell & Norvig (2021) , p. 986."
+ol,↑ Chalmers (1995) .
+ol,↑ Dennett (1991) .
+ol,↑ Horst (2005) .
+ol,↑ Searle (1999) .
+ol,"↑ Searle (1980) , p. 1."
+ol,"↑ Russell & Norvig (2021) , p. 1032."
+ol,"↑ Searle's Chinese room argument: Searle (1980) . Searle's original presentation of the thought experiment., Searle (1999) .
+Discussion: Russell & Norvig (2021 , pp. 985) , McCorduck (2004 , pp. 443–445) , Crevier (1993 , pp. 269–271)"
+ol,"↑ Leith, Sam (7 July 2022). ""Nick Bostrom: How can we be certain a machine isn't conscious?"" . The Spectator . Archived from the original on 26 September 2024 . Retrieved 23 February 2024 ."
+ol,"1 2 3 Thomson, Jonny (31 October 2022). ""Why don't robots have rights?"" . Big Think . Archived from the original on 13 September 2024 . Retrieved 23 February 2024 ."
+ol,"1 2 Kateman, Brian (24 July 2023). ""AI Should Be Terrified of Humans"" . Time . Archived from the original on 25 September 2024 . Retrieved 23 February 2024 ."
+ol,"↑ Wong, Jeff (10 July 2023). ""What leaders need to know about robot rights"" . Fast Company ."
+ol,"↑ Hern, Alex (12 January 2017). ""Give robots 'personhood' status, EU committee argues"" . The Guardian . ISSN 0261-3077 . Archived from the original on 5 October 2024 . Retrieved 23 February 2024 ."
+ol,"↑ Dovey, Dana (14 April 2018). ""Experts Don't Think Robots Should Have Rights"" . Newsweek . Archived from the original on 5 October 2024 . Retrieved 23 February 2024 ."
+ol,"↑ Cuddy, Alice (13 April 2018). ""Robot rights violate human rights, experts warn EU"" . euronews . Archived from the original on 19 September 2024 . Retrieved 23 February 2024 ."
+ol,"↑ The Intelligence explosion and technological singularity : Russell & Norvig (2021 , pp. 1004–1005) , Omohundro (2008) , Kurzweil (2005) , I. J. Good 's ""intelligence explosion"": Good (1965) , Vernor Vinge 's ""singularity"": Vinge (1993) ."
+ol,"↑ Russell & Norvig (2021) , p. 1005."
+ol,"↑ Transhumanism : Moravec (1988) , Kurzweil (2005) , Russell & Norvig (2021 , p. 1005)"
+ol,"↑ AI as evolution: Edward Fredkin is quoted in McCorduck (2004 , p. 401) , Butler (1863) , Dyson (1998)"
+ol,"↑ AI in myth: McCorduck (2004 , pp. 4–5)"
+ol,"↑ McCorduck (2004) , pp. 340–400."
+ol,↑ Buttazzo (2001) .
+ol,↑ Anderson (2008) .
+ol,↑ McCauley (2007) .
+ol,↑ Galvan (1997) .
+ul,"Domingos (2015 , p. 88) (kernel methods)"
+ul,"Luger, George; Stubblefield, William (2004). Artificial Intelligence: Structures and Strategies for Complex Problem Solving (5th ed.). Benjamin/Cummings. ISBN 978-0-8053-4780-7 . Archived from the original on 26 July 2020 . Retrieved 17 December 2019 ."
+ul,"Nilsson, Nils (1998). Artificial Intelligence: A New Synthesis . Morgan Kaufmann. ISBN 978-1-5586-0467-4 . Archived from the original on 26 July 2020 . Retrieved 18 November 2019 ."
+ul,"Poole, David ; Mackworth, Alan ; Goebel, Randy (1998). Computational Intelligence: A Logical Approach . New York: Oxford University Press. ISBN 978-0-1951-0270-3 . Archived from the original on 26 July 2020 . Retrieved 22 August 2020 . Later edition: Poole, David; Mackworth, Alan (2017). Artificial Intelligence: Foundations of Computational Agents (2nd ed.). Cambridge University Press. ISBN 978-1-1071-9539-4 . Archived from the original on 7 December 2017 . Retrieved 6 December 2017 ."
+ul,"Rich, Elaine ; Knight, Kevin; Nair, Shivashankar (2010). Artificial Intelligence (3rd ed.). New Delhi : Tata McGraw Hill India. ISBN 978-0-0700-8770-5 ."
+ul,"Russell, Stuart J. ; Norvig, Peter (2021). Artificial Intelligence: A Modern Approach (4th ed.). Hoboken : Pearson . ISBN 978-0-1346-1099-3 . LCCN 20190474 ."
+ul,"Russell, Stuart J. ; Norvig, Peter (2003), Artificial Intelligence: A Modern Approach (2nd ed.), Upper Saddle River, New Jersey: Prentice Hall, ISBN 0-13-790395-2 ."
+ul,"Ciaramella, Alberto ; Ciaramella, Marco (2024). Introduction to Artificial Intelligence: from data analysis to generative AI . Intellisemantic Editions. ISBN 978-8-8947-8760-3 ."
+ul,"Crevier, Daniel (1993). AI: The Tumultuous Search for Artificial Intelligence . New York, NY: BasicBooks. ISBN 0-465-02997-3 ."
+ul,"McCorduck, Pamela (2004), Machines Who Think (2nd ed.), Natick, Massachusetts: A. K. Peters, ISBN 1-5688-1205-1"
+ul,"Newquist, H. P. (1994). The Brain Makers: Genius, Ego, And Greed In The Quest For Machines That Think . New York: Macmillan/SAMS. ISBN 978-0-6723-0412-5 ."
+ul,"Alter, Alexandra; Harris, Elizabeth A. (20 September 2023), ""Franzen, Grisham and Other Prominent Authors Sue OpenAI"" , The New York Times , archived from the original on 14 September 2024 , retrieved 5 October 2024"
+ul,"Altman, Sam ; Brockman, Greg ; Sutskever, Ilya (22 May 2023). ""Governance of Superintelligence"" . openai.com . Archived from the original on 27 May 2023 . Retrieved 27 May 2023 ."
+ul,"Anderson, Susan Leigh (2008). ""Asimov's 'three laws of robotics' and machine metaethics"". AI & Society . 22 (4): 477– 493. doi : 10.1007/s00146-007-0094-5 ."
+ul,"Anderson, Michael; Anderson, Susan Leigh (2011). Machine Ethics . Cambridge University Press."
+ul,"Arntz, Melanie; Gregory, Terry; Zierahn, Ulrich (2016), ""The risk of automation for jobs in OECD countries: A comparative analysis"", OECD Social, Employment, and Migration Working Papers 189"
+ul,"Asada, M.; Hosoda, K.; Kuniyoshi, Y.; Ishiguro, H.; Inui, T.; Yoshikawa, Y.; Ogino, M.; Yoshida, C. (2009). ""Cognitive developmental robotics: a survey"". IEEE Transactions on Autonomous Mental Development . 1 (1): 12– 34. Bibcode : 2009ITAMD...1...12A . doi : 10.1109/tamd.2009.2021702 ."
+ul,"""Ask the AI experts: What's driving today's progress in AI?"" . McKinsey & Company . Archived from the original on 13 April 2018 . Retrieved 13 April 2018 ."
+ul,"Barfield, Woodrow; Pagallo, Ugo (2018). Research handbook on the law of artificial intelligence . Cheltenham, UK: Edward Elgar Publishing. ISBN 978-1-7864-3904-8 . OCLC 1039480085 ."
+ul,"Beal, J.; Winston, Patrick (2009), ""The New Frontier of Human-Level Artificial Intelligence"", IEEE Intelligent Systems , 24 (4): 21– 24, Bibcode : 2009IISys..24d..21B , doi : 10.1109/MIS.2009.75 , hdl : 1721.1/52357"
+ul,"Berdahl, Carl Thomas; Baker, Lawrence; Mann, Sean; Osoba, Osonde; Girosi, Federico (7 February 2023). ""Strategies to Improve the Impact of Artificial Intelligence on Health Equity: Scoping Review"" . JMIR AI . 2 e42936. doi : 10.2196/42936 . PMC 11041459 . PMID 38875587 ."
+ul,"Berryhill, Jamie; Heang, Kévin Kok; Clogher, Rob; McBride, Keegan (2019). Hello, World: Artificial Intelligence and its Use in the Public Sector (PDF) . Paris: OECD Observatory of Public Sector Innovation. Archived (PDF) from the original on 20 December 2019 . Retrieved 9 August 2020 ."
+ul,"Bertini, Marco; Del Bimbo, Alberto; Torniai, Carlo (2006). ""Automatic annotation and semantic retrieval of video sequences using multimedia ontologies"". Proceedings of the 14th ACM international conference on Multimedia . pp. 679– 682. doi : 10.1145/1180639.1180782 . ISBN 1-59593-447-2 ."
+ul,"Bostrom, Nick (2014). Superintelligence: Paths, Dangers, Strategies . Oxford University Press."
+ul,"Bostrom, Nick (2015). ""What happens when our computers get smarter than we are?"" . TED (conference) . Archived from the original on 25 July 2020 . Retrieved 30 January 2020 ."
+ul,"Brooks, Rodney (10 November 2014). ""artificial intelligence is a tool, not a threat"" . Rethink Robotics . Archived from the original on 12 November 2014."
+ul,"Brooks, Rodney A. (1990). ""Elephants don't play chess"". Robotics and Autonomous Systems . 6 ( 1– 2): 3– 15. doi : 10.1016/S0921-8890(05)80025-9 ."
+ul,"Buiten, Miriam C (2019). ""Towards Intelligent Regulation of Artificial Intelligence"" . European Journal of Risk Regulation . 10 (1): 41– 59. doi : 10.1017/err.2019.8 . ISSN 1867-299X ."
+ul,"Bushwick, Sophie (16 March 2023), ""What the New GPT-4 AI Can Do"" , Scientific American , archived from the original on 22 August 2023 , retrieved 5 October 2024"
+ul,"Butler, Samuel (13 June 1863). ""Darwin among the Machines"" . Letters to the Editor. The Press . Christchurch, New Zealand. Archived from the original on 19 September 2008 . Retrieved 16 October 2014 – via Victoria University of Wellington."
+ul,"Buttazzo, G. (July 2001). ""Artificial consciousness: Utopia or real possibility?"". Computer . 34 (7): 24– 30. Bibcode : 2001Compr..34g..24B . doi : 10.1109/2.933500 ."
+ul,"Cambria, Erik; White, Bebo (May 2014). ""Jumping NLP Curves: A Review of Natural Language Processing Research [Review Article]"". IEEE Computational Intelligence Magazine . 9 (2): 48– 57. doi : 10.1109/MCI.2014.2307227 ."
+ul,"Cellan-Jones, Rory (2 December 2014). ""Stephen Hawking warns artificial intelligence could end mankind"" . BBC News . Archived from the original on 30 October 2015 . Retrieved 30 October 2015 ."
+ul,"Chalmers, David (1995). ""Facing up to the problem of consciousness"" . Journal of Consciousness Studies . 2 (3): 200– 219."
+ul,"Challa, Subhash; Moreland, Mark R.; Mušicki, Darko; Evans, Robin J. (2011). Fundamentals of Object Tracking . Cambridge University Press. doi : 10.1017/CBO9780511975837 . ISBN 978-0-5218-7628-5 ."
+ul,"Christian, Brian (2020). The Alignment Problem : Machine learning and human values . W. W. Norton & Company. ISBN 978-0-3938-6833-3 . OCLC 1233266753 ."
+ul,"Christensen, Clayton M. (1997). The innovator's dilemma: when new technologies cause great firms to fail . Boston, Massachusetts, USA: Harvard Business School Press . ISBN 978-0-87584-585-2 ."
+ul,"Ciresan, D.; Meier, U.; Schmidhuber, J. (2012). ""Multi-column deep neural networks for image classification"". 2012 IEEE Conference on Computer Vision and Pattern Recognition . pp. 3642– 3649. arXiv : 1202.2745 . doi : 10.1109/cvpr.2012.6248110 . ISBN 978-1-4673-1228-8 ."
+ul,"Clark, Jack (2015b). ""Why 2015 Was a Breakthrough Year in Artificial Intelligence"" . Bloomberg.com . Archived from the original on 23 November 2016 . Retrieved 23 November 2016 ."
+ul,"CNA (12 January 2019). ""Commentary: Bad news. Artificial intelligence is biased"" . CNA . Archived from the original on 12 January 2019 . Retrieved 19 June 2020 ."
+ul,"Cybenko, G. (1988). Continuous valued neural networks with two hidden layers are sufficient (Report). Department of Computer Science, Tufts University."
+ul,"Deng, L.; Yu, D. (2014). ""Deep Learning: Methods and Applications"" (PDF) . Foundations and Trends in Signal Processing . 7 ( 3– 4): 197– 387. doi : 10.1561/2000000039 . Archived (PDF) from the original on 14 March 2016 . Retrieved 18 October 2014 ."
+ul,"Dennett, Daniel (1991). Consciousness Explained . The Penguin Press. ISBN 978-0-7139-9037-9 ."
+ul,"DiFeliciantonio, Chase (3 April 2023). ""AI has already changed the world. This report shows how"" . San Francisco Chronicle . Archived from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Dickson, Ben (2 May 2022). ""Machine learning: What is the transformer architecture?"" . TechTalks . Archived from the original on 22 November 2023 . Retrieved 22 November 2023 ."
+ul,"Domingos, Pedro (2015). The Master Algorithm: How the Quest for the Ultimate Learning Machine Will Remake Our World . Basic Books . ISBN 978-0-4650-6570-7 ."
+ul,"Dreyfus, Hubert (1972). What Computers Can't Do . New York: MIT Press. ISBN 978-0-0601-1082-6 ."
+ul,"Dreyfus, Hubert ; Dreyfus, Stuart (1986). Mind over Machine: The Power of Human Intuition and Expertise in the Era of the Computer . Oxford: Blackwell. ISBN 978-0-0290-8060-3 . Archived from the original on 26 July 2020 . Retrieved 22 August 2020 ."
+ul,"Dyson, George (1998). Darwin among the Machines . Allan Lane Science. ISBN 978-0-7382-0030-9 . Archived from the original on 26 July 2020 . Retrieved 22 August 2020 ."
+ul,"Edelson, Edward (1991). The Nervous System . New York: Chelsea House. ISBN 978-0-7910-0464-7 . Archived from the original on 26 July 2020 . Retrieved 18 November 2019 ."
+ul,"Edwards, Benj (17 May 2023). ""Poll: AI poses risk to humanity, according to majority of Americans"" . Ars Technica . Archived from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Fearn, Nicholas (2007). The Latest Answers to the Oldest Questions: A Philosophical Adventure with the World's Greatest Thinkers . New York: Grove Press. ISBN 978-0-8021-1839-4 ."
+ul,"Ford, Martin; Colvin, Geoff (6 September 2015). ""Will robots create more jobs than they destroy?"" . The Guardian . Archived from the original on 16 June 2018 . Retrieved 13 January 2018 ."
+ul,"Fox News (2023). ""Fox News Poll"" (PDF) . Fox News. Archived (PDF) from the original on 12 May 2023 . Retrieved 19 June 2023 ."
+ul,"Frey, Carl Benedikt; Osborne, Michael A (2017). ""The future of employment: How susceptible are jobs to computerisation?"" . Technological Forecasting and Social Change . 114 : 254– 280. doi : 10.1016/j.techfore.2016.08.019 ."
+ul,"""From not working to neural networking"" . The Economist . 2016. Archived from the original on 31 December 2016 . Retrieved 26 April 2018 ."
+ul,"Galvan, Jill (1 January 1997). ""Entering the Posthuman Collective in Philip K. Dick's ""Do Androids Dream of Electric Sheep?"" "". Science Fiction Studies . 24 (3): 413– 429. doi : 10.1525/sfs.24.3.0413 . JSTOR 4240644 ."
+ul,"Geist, Edward Moore (9 August 2015). ""Is artificial intelligence really an existential threat to humanity?"" . Bulletin of the Atomic Scientists . Archived from the original on 30 October 2015 . Retrieved 30 October 2015 ."
+ul,"Gibbs, Samuel (27 October 2014). ""Elon Musk: artificial intelligence is our biggest existential threat"" . The Guardian . Archived from the original on 30 October 2015 . Retrieved 30 October 2015 ."
+ul,"Goffrey, Andrew (2008). ""Algorithm"". In Fuller, Matthew (ed.). Software studies: a lexicon . Cambridge, Mass.: MIT Press. pp. 15 –20. ISBN 978-1-4356-4787-9 ."
+ul,"Goldman, Sharon (14 September 2022). ""10 years later, deep learning 'revolution' rages on, say AI pioneers Hinton, LeCun and Li"" . VentureBeat . Archived from the original on 5 October 2024 . Retrieved 8 December 2023 ."
+ul,"Good, I. J. (1965), Speculations Concerning the First Ultraintelligent Machine , archived from the original on 10 July 2023 , retrieved 5 October 2024"
+ul,"Goodfellow, Ian; Bengio, Yoshua; Courville, Aaron (2016), Deep Learning , MIT Press., archived from the original on 16 April 2016 , retrieved 12 November 2017"
+ul,"Goodman, Bryce; Flaxman, Seth (2017). ""EU regulations on algorithmic decision-making and a 'right to explanation' "". AI Magazine . 38 (3): 50. arXiv : 1606.08813 . doi : 10.1609/aimag.v38i3.2741 ."
+ul,Government Accountability Office (13 September 2022). Consumer Data: Increasing Use Poses Risks to Privacy . gao.gov (Report). Archived from the original on 13 September 2024 . Retrieved 5 October 2024 .
+ul,"Grant, Nico; Hill, Kashmir (22 May 2023). ""Google's Photo App Still Can't Find Gorillas. And Neither Can Apple's"" . The New York Times . Archived from the original on 14 September 2024 . Retrieved 5 October 2024 ."
+ul,"Goswami, Rohan (5 April 2023). ""Here's where the A.I. jobs are"" . CNBC . Archived from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Harari, Yuval Noah (October 2018). ""Why Technology Favors Tyranny"" . The Atlantic . Archived from the original on 25 September 2021 . Retrieved 23 September 2021 ."
+ul,"Harari, Yuval Noah (2023). ""AI and the future of humanity"" . YouTube . Archived from the original on 30 September 2024 . Retrieved 5 October 2024 ."
+ul,"Haugeland, John (1985). Artificial Intelligence: The Very Idea . Cambridge, Mass.: MIT Press. ISBN 978-0-2620-8153-5 ."
+ul,"Hinton, G.; Deng, L.; Yu, D.; Dahl, G.; Mohamed, A.; Jaitly, N.; Senior, A.; Vanhoucke, V.; Nguyen, P.; Sainath, T. ; Kingsbury, B. (2012). ""Deep Neural Networks for Acoustic Modeling in Speech Recognition – The shared views of four research groups"". IEEE Signal Processing Magazine . 29 (6): 82– 97. Bibcode : 2012ISPM...29...82H . doi : 10.1109/msp.2012.2205597 ."
+ul,Geoffrey Hinton. AI: What Could Go Wrong? with Geoffrey Hinton . Interviewed by Jon Stewart. The Weekly Show with Jon Stewart.  Event occurs at 38:51-38:08 – via YouTube.
+ul,"Holley, Peter (28 January 2015). ""Bill Gates on dangers of artificial intelligence: 'I don't understand why some people are not concerned' "" . The Washington Post . ISSN 0190-8286 . Archived from the original on 30 October 2015 . Retrieved 30 October 2015 ."
+ul,"Hornik, Kurt; Stinchcombe, Maxwell; White, Halbert (1989). Multilayer Feedforward Networks are Universal Approximators (PDF) . Neural Networks . Vol. 2. Pergamon Press. pp. 359– 366. Archived (PDF) from the original on 21 April 2023 . Retrieved 5 October 2024 ."
+ul,"Horst, Steven (2005). ""The Computational Theory of Mind"" . The Stanford Encyclopedia of Philosophy . Archived from the original on 6 March 2016 . Retrieved 7 March 2016 ."
+ul,"Howe, J. (November 1994). ""Artificial Intelligence at Edinburgh University: a Perspective"" . Archived from the original on 15 May 2007 . Retrieved 30 August 2007 ."
+ul,"IGM Chicago (30 June 2017). ""Robots and Artificial Intelligence"" . igmchicago.org . Archived from the original on 1 May 2019 . Retrieved 3 July 2019 ."
+ul,"Iphofen, Ron; Kritikos, Mihalis (3 January 2019). ""Regulating artificial intelligence and robotics: ethics by design in a digital society"". Contemporary Social Science . 16 (2): 170– 184. doi : 10.1080/21582041.2018.1563803 . ISSN 2158-2041 ."
+ul,"Jordan, M. I.; Mitchell, T. M. (16 July 2015). ""Machine learning: Trends, perspectives, and prospects"". Science . 349 (6245): 255– 260. Bibcode : 2015Sci...349..255J . doi : 10.1126/science.aaa8415 . PMID 26185243 ."
+ul,"Kahneman, Daniel; Slovic, Paul; Tversky, Amos (1982). Judgment Under Uncertainty: Heuristics and Biases . Cambridge University Press."
+ul,"Kahneman, Daniel (2011). Thinking, Fast and Slow . Macmillan. ISBN 978-1-4299-6935-2 . Archived from the original on 15 March 2023 . Retrieved 8 April 2012 ."
+ul,"Kasperowicz, Peter (1 May 2023). ""Regulate AI? GOP much more skeptical than Dems that government can do it right: poll"" . Fox News . Archived from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Katz, Yarden (1 November 2012). ""Noam Chomsky on Where Artificial Intelligence Went Wrong"" . The Atlantic . Archived from the original on 28 February 2019 . Retrieved 26 October 2014 ."
+ul,"""Kismet"" . MIT Artificial Intelligence Laboratory, Humanoid Robotics Group. Archived from the original on 17 October 2014 . Retrieved 25 October 2014 ."
+ul,"Kissinger, Henry (1 November 2021). ""The Challenge of Being Human in the Age of AI"" . The Wall Street Journal . Archived from the original on 4 November 2021 . Retrieved 4 November 2021 ."
+ul,"Kobielus, James (27 November 2019). ""GPUs Continue to Dominate the AI Accelerator Market for Now"" . InformationWeek . Archived from the original on 19 October 2021 . Retrieved 11 June 2020 ."
+ul,"Kuperman, G. J.; Reichley, R. M.; Bailey, T. C. (1 July 2006). ""Using Commercial Knowledge Bases for Clinical Decision Support: Opportunities, Hurdles, and Recommendations"" . Journal of the American Medical Informatics Association . 13 (4): 369– 371. doi : 10.1197/jamia.M2055 . PMC 1513681 . PMID 16622160 ."
+ul,"Kurzweil, Ray (2005). The Singularity is Near . Penguin Books. ISBN 978-0-6700-3384-3 ."
+ul,"Langley, Pat (2011). ""The changing science of machine learning"" . Machine Learning . 82 (3): 275– 279. doi : 10.1007/s10994-011-5242-y ."
+ul,"Larson, Jeff; Angwin, Julia (23 May 2016). ""How We Analyzed the COMPAS Recidivism Algorithm"" . ProPublica . Archived from the original on 29 April 2019 . Retrieved 19 June 2020 ."
+ul,"Laskowski, Nicole (November 2023). ""What is Artificial Intelligence and How Does AI Work? TechTarget"" . Enterprise AI . Archived from the original on 5 October 2024 . Retrieved 30 October 2023 ."
+ul,"Law Library of Congress (U.S.). Global Legal Research Directorate, issuing body. (2019). Regulation of artificial intelligence in selected jurisdictions . LCCN 2019668143 . OCLC 1110727808 ."
+ul,"Lee, Timothy B. (22 August 2014). ""Will artificial intelligence destroy humanity? Here are 5 reasons not to worry"" . Vox . Archived from the original on 30 October 2015 . Retrieved 30 October 2015 ."
+ul,"Lenat, Douglas ; Guha, R. V. (1989). Building Large Knowledge-Based Systems . Addison-Wesley. ISBN 978-0-2015-1752-1 ."
+ul,"Lighthill, James (1973). ""Artificial Intelligence: A General Survey"". Artificial Intelligence: a paper symposium . Science Research Council."
+ul,"Lipartito, Kenneth (6 January 2011), The Narrative and the Algorithm: Genres of Credit Reporting from the Nineteenth Century to Today (PDF) (Unpublished manuscript), SSRN 1736283 , archived (PDF) from the original on 9 October 2022"
+ul,"Lohr, Steve (2017). ""Robots Will Take Jobs, but Not as Fast as Some Fear, New Report Says"" . The New York Times . Archived from the original on 14 January 2018 . Retrieved 13 January 2018 ."
+ul,"Lungarella, M.; Metta, G.; Pfeifer, R.; Sandini, G. (2003). ""Developmental robotics: a survey"". Connection Science . 15 (4): 151– 190. Bibcode : 2003ConSc..15..151L . doi : 10.1080/09540090310001655110 ."
+ul,"""Machine Ethics"" . aaai.org . Archived from the original on 29 November 2014."
+ul,"Madrigal, Alexis C. (27 February 2015). ""The case against killer robots, from a guy actually working on artificial intelligence"" . Fusion.net . Archived from the original on 4 February 2016 . Retrieved 31 January 2016 ."
+ul,"Mahdawi, Arwa (26 June 2017). ""What jobs will still be around in 20 years? Read this to prepare your future"" . The Guardian . Archived from the original on 14 January 2018 . Retrieved 13 January 2018 ."
+ul,"Maker, Meg Houston (2006), AI@50: AI Past, Present, Future , Dartmouth College, archived from the original on 8 October 2008 , retrieved 16 October 2008"
+ul,"Marmouyet, Françoise (15 December 2023). ""Google's Gemini: is the new AI model really better than ChatGPT?"" . The Conversation . Archived from the original on 4 March 2024 . Retrieved 25 December 2023 ."
+ul,"Minsky, Marvin (1986), The Society of Mind , Simon and Schuster"
+ul,"McCarthy, John ; Minsky, Marvin ; Rochester, Nathan ; Shannon, Claude (1955). ""A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence"" . stanford.edu . Archived from the original on 26 August 2007 . Retrieved 30 August 2007 ."
+ul,"McCarthy, John (2007), ""From Here to Human-Level AI"", Artificial Intelligence , p. 171"
+ul,"McCarthy, John (1999), What is AI? , archived from the original on 4 December 2022 , retrieved 4 December 2022"
+ul,"McCauley, Lee (2007). ""AI armageddon and the three laws of robotics"". Ethics and Information Technology . 9 (2): 153– 164. doi : 10.1007/s10676-007-9138-2 . ProQuest 222198675 ."
+ul,"McGarry, Ken (1 December 2005). ""A survey of interestingness measures for knowledge discovery"". The Knowledge Engineering Review . 20 (1): 39– 61. doi : 10.1017/S0269888905000408 ."
+ul,"McGaughey, Ewan (2022). ""Will Robots Automate Your Job Away? Full Employment, Basic Income and Economic Democracy"". Industrial Law Journal . 51 (3): 511– 559. doi : 10.1093/indlaw/dwab010 . SSRN 3044448 ."
+ul,"Merkle, Daniel; Middendorf, Martin (2013). ""Swarm Intelligence"". In Burke, Edmund K.; Kendall, Graham (eds.). Search Methodologies: Introductory Tutorials in Optimization and Decision Support Techniques . Springer Science & Business Media. ISBN 978-1-4614-6940-7 ."
+ul,"Minsky, Marvin (1967), Computation: Finite and Infinite Machines , Englewood Cliffs, N.J.: Prentice-Hall"
+ul,"Moravec, Hans (1988). Mind Children . Harvard University Press. ISBN 978-0-6745-7616-2 . Archived from the original on 26 July 2020 . Retrieved 18 November 2019 ."
+ul,"Müller, Vincent C.; Bostrom, Nick (2014). ""Future Progress in Artificial Intelligence: A Poll Among Experts"". AI Matters . 1 (1): 9– 11. doi : 10.1145/2639475.2639478 ."
+ul,"Neumann, Bernd; Möller, Ralf (January 2008). ""On scene interpretation with description logics"". Image and Vision Computing . 26 (1): 82– 101. doi : 10.1016/j.imavis.2007.08.013 ."
+ul,"Nilsson, Nils (1995), ""Eyes on the Prize"", AI Magazine , vol. 16, pp. 9– 17"
+ul,"Newell, Allen ; Simon, H. A. (1976). ""Computer Science as Empirical Inquiry: Symbols and Search"" . Communications of the ACM . 19 (3): 113– 126. doi : 10.1145/360018.360022 ."
+ul,"Nicas, Jack (7 February 2018). ""How YouTube Drives People to the Internet's Darkest Corners"" . The Wall Street Journal . ISSN 0099-9660 . Archived from the original on 5 October 2024 . Retrieved 16 June 2018 ."
+ul,"Nilsson, Nils (1983). ""Artificial Intelligence Prepares for 2001"" (PDF) . AI Magazine . 1 (1). Archived (PDF) from the original on 17 August 2020 . Retrieved 22 August 2020 . Presidential Address to the Association for the Advancement of Artificial Intelligence ."
+ul,"NRC (United States National Research Council) (1999). ""Developments in Artificial Intelligence"" . Funding a Revolution: Government Support for Computing Research . National Academies Press. ISBN 978-0-309-52501-5 ."
+ul,"Omohundro, Steve (2008). The Nature of Self-Improving Artificial Intelligence (PDF) . 2007 Singularity Summit. San Francisco, CA."
+ul,"Oudeyer, P-Y. (2010). ""On the impact of robotics in behavioral and cognitive sciences: from insect navigation to human cognitive development"" . IEEE Transactions on Autonomous Mental Development . 2 (1): 2– 16. Bibcode : 2010ITAMD...2....2O . doi : 10.1109/tamd.2009.2039057 ."
+ul,"Pennachin, C.; Goertzel, B. (2007). ""Contemporary Approaches to Artificial General Intelligence"". Artificial General Intelligence . Cognitive Technologies. Berlin, Heidelberg: Springer. pp. 1– 30. doi : 10.1007/978-3-540-68677-4_1 . ISBN 978-3-5402-3733-4 ."
+ul,"Pinker, Steven (2007) [1994], The Language Instinct , Perennial Modern Classics, Harper, ISBN 978-0-0613-3646-1"
+ul,"Poria, Soujanya; Cambria, Erik; Bajpai, Rajiv; Hussain, Amir (September 2017). ""A review of affective computing: From unimodal analysis to multimodal fusion"". Information Fusion . 37 : 98– 125. Bibcode : 2017InfFu..37...98P . doi : 10.1016/j.inffus.2017.02.003 . hdl : 1893/25490 ."
+ul,"Raffaele, Huang (20 August 2026). ""The Brains Who Powered China's Surprising AI Leap"" . The Wall Street Journal ."
+ul,"Rawlinson, Kevin (29 January 2015). ""Microsoft's Bill Gates insists AI is a threat"" . BBC News . Archived from the original on 29 January 2015 . Retrieved 30 January 2015 ."
+ul,"Reisner, Alex (19 August 2023), ""Revealed: The Authors Whose Pirated Books are Powering Generative AI"" , The Atlantic , archived from the original on 3 October 2024 , retrieved 5 October 2024"
+ul,"Roberts, Jacob (2016). ""Thinking Machines: The Search for Artificial Intelligence"" . Distillations . Vol. 2, no. 2. pp. 14– 23. Archived from the original on 19 August 2018 . Retrieved 20 March 2018 ."
+ul,"Robitzski, Dan (5 September 2018). ""Five experts share what scares them the most about AI"" . Futurism . Archived from the original on 8 December 2019 . Retrieved 8 December 2019 ."
+ul,"Rose, Steve (11 July 2023). ""AI Utopia or dystopia?"". The Guardian Weekly . pp. 42– 43."
+ul,"Rothman, Denis (7 October 2020). ""Exploring LIME Explanations and the Mathematics Behind It"" . Codemotion . Archived from the original on 25 November 2023 . Retrieved 25 November 2023 ."
+ul,"Rumelhart, David E.; Hinton, Geoffrey E.; Williams, Ronald J. (1986). ""Learning representations by back-propagating errors"" . Nature . 323 (6088): 533– 536. Bibcode : 1986Natur.323..533R . doi : 10.1038/323533a0 ."
+ul,"Russell, Stuart (2019). Human Compatible: Artificial Intelligence and the Problem of Control . United States: Viking. ISBN 978-0-5255-5861-3 . OCLC 1083694322 ."
+ul,"Sainato, Michael (19 August 2015). ""Stephen Hawking, Elon Musk, and Bill Gates Warn About Artificial Intelligence"" . Observer . Archived from the original on 30 October 2015 . Retrieved 30 October 2015 ."
+ul,"Sample, Ian (5 November 2017). ""Computer says no: why making AIs fair, accountable and transparent is crucial"" . The Guardian . Archived from the original on 10 October 2022 . Retrieved 30 January 2018 ."
+ul,"Samoilenko, Sergei A.; Suvorova, Inna (10 June 2023). ""Artificial Intelligence and Deepfakes in Strategic Deception Campaigns: The U.S. and Russian Experiences"" . The Palgrave Handbook of Malicious Use of AI and Psychological Security . Cham: Palgrave Macmillan . pp. 507– 529. doi : 10.1007/978-3-031-22552-9_19 . ISBN 978-3-031-22552-9 . Retrieved 16 June 2026 ."
+ul,"Scassellati, Brian (2002). ""Theory of mind for a humanoid robot"". Autonomous Robots . 12 (1): 13– 24. doi : 10.1023/A:1013298507114 ."
+ul,"Schmidhuber, J. (2015). ""Deep Learning in Neural Networks: An Overview"". Neural Networks . 61 : 85– 117. arXiv : 1404.7828 . Bibcode : 2015NN.....61...85S . doi : 10.1016/j.neunet.2014.09.003 . PMID 25462637 ."
+ul,"Schmidhuber, Jürgen (2022). ""Annotated History of Modern AI and Deep Learning"" . Archived from the original on 7 August 2023 . Retrieved 5 October 2024 ."
+ul,"Searle, John (1980). ""Minds, Brains and Programs"". Behavioral and Brain Sciences . 3 (3): 417– 457. doi : 10.1017/S0140525X00005756 ."
+ul,"Searle, John (1999). Mind, language and society . New York: Basic Books. ISBN 978-0-4650-4521-1 . OCLC 231867665 . Archived from the original on 26 July 2020 . Retrieved 22 August 2020 ."
+ul,"Simon, H. A. (1965), The Shape of Automation for Men and Management , New York: Harper & Row, OCLC 1483817127"
+ul,"Simonite, Tom (31 March 2016). ""How Google Plans to Solve Artificial Intelligence"" . MIT Technology Review . Archived from the original on 16 September 2024 . Retrieved 5 October 2024 ."
+ul,"Smith, Craig S. (15 March 2023). ""ChatGPT-4 Creator Ilya Sutskever on AI Hallucinations and AI Democracy"" . Forbes . Archived from the original on 18 September 2024 . Retrieved 25 December 2023 ."
+ul,"Smoliar, Stephen W.; Zhang, HongJiang (1994). ""Content based video indexing and retrieval"" . IEEE MultiMedia . 1 (2): 62– 72. doi : 10.1109/93.311653 ."
+ul,"Solomonoff, Ray (1956). An Inductive Inference Machine (PDF) . Dartmouth Summer Research Conference on Artificial Intelligence. Archived (PDF) from the original on 26 April 2011 . Retrieved 22 March 2011 – via std.com, pdf scanned copy of the original. Later published as Solomonoff, Ray (1957). ""An Inductive Inference Machine"". IRE Convention Record . Vol. Section on Information Theory, part 2. pp. 56– 62."
+ul,"Stanford University (2023). ""Artificial Intelligence Index Report 2023/Chapter 6: Policy and Governance"" (PDF) . AI Index. Archived (PDF) from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Stewart, Jon (9 October 2025). ""AI: What Could Go Wrong? With Geoffrey Hinton"" . The Weekly Show with Jon Stewart (Podcast)."
+ul,"Tao, Jianhua; Tan, Tieniu (2005). Affective Computing and Intelligent Interaction . Affective Computing: A Review. Lecture Notes in Computer Science. Vol. 3784. Springer. pp. 981– 995. doi : 10.1007/11573548 . ISBN 978-3-5402-9621-8 ."
+ul,"Taylor, Josh; Hern, Alex (2 May 2023). "" 'Godfather of AI' Geoffrey Hinton quits Google and warns over dangers of misinformation"" . The Guardian . Archived from the original on 5 October 2024 . Retrieved 5 October 2024 ."
+ul,"Thompson, Derek (23 January 2014). ""What Jobs Will the Robots Take?"" . The Atlantic . Archived from the original on 24 April 2018 . Retrieved 24 April 2018 ."
+ul,"Thro, Ellen (1993). Robotics: The Marriage of Computers and Machines . New York: Facts on File. ISBN 978-0-8160-2628-9 . Archived from the original on 26 July 2020 . Retrieved 22 August 2020 ."
+ul,"Toews, Rob (3 September 2023). ""Transformers Revolutionized AI. What Will Replace Them?"" . Forbes . Archived from the original on 8 December 2023 . Retrieved 8 December 2023 ."
+ul,"Turing, Alan (October 1950). ""Computing Machinery and Intelligence"" . Mind . 59 (236): 433– 460. doi : 10.1093/mind/LIX.236.433 . ISSN 1460-2113 . JSTOR 2251299 . S2CID 14636783 ."
+ul,UNESCO Science Report: the Race Against Time for Smarter Development . Paris: UNESCO. 2021. ISBN 978-9-2310-0450-6 . Archived from the original on 18 June 2022 . Retrieved 18 September 2021 .
+ul,"Urbina, Fabio; Lentzos, Filippa; Invernizzi, Cédric; Ekins, Sean (7 March 2022). ""Dual use of artificial-intelligence-powered drug discovery"" . Nature Machine Intelligence . 4 (3): 189– 191. doi : 10.1038/s42256-022-00465-9 . PMC 9544280 . PMID 36211133 ."
+ul,"Valance, Christ (30 May 2023). ""Artificial intelligence could lead to extinction, experts warn"" . BBC News . Archived from the original on 17 June 2023 . Retrieved 18 June 2023 ."
+ul,"Valinsky, Jordan (11 April 2019), ""Amazon reportedly employs thousands of people to listen to your Alexa conversations"" , CNN.com , archived from the original on 26 January 2024 , retrieved 5 October 2024"
+ul,"Verma, Yugesh (25 December 2021). ""A Complete Guide to SHAP – SHAPley Additive exPlanations for Practitioners"" . Analytics India Magazine . Archived from the original on 25 November 2023 . Retrieved 25 November 2023 ."
+ul,"Vincent, James (7 November 2019). ""OpenAI has published the text-generating AI it said was too dangerous to share"" . The Verge . Archived from the original on 11 June 2020 . Retrieved 11 June 2020 ."
+ul,"Vincent, James (15 November 2022). ""The scary truth about AI copyright is nobody knows what will happen next"" . The Verge . Archived from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Vincent, James (3 April 2023). ""AI is entering an era of corporate control"" . The Verge . Archived from the original on 19 June 2023 . Retrieved 19 June 2023 ."
+ul,"Vinge, Vernor (1993). ""The Coming Technological Singularity: How to Survive in the Post-Human Era"" . Vision 21: Interdisciplinary Science and Engineering in the Era of Cyberspace : 11. Bibcode : 1993vise.nasa...11V . Archived from the original on 1 January 2007 . Retrieved 14 November 2011 ."
+ul,"Waddell, Kaveh (2018). ""Chatbots Have Entered the Uncanny Valley"" . The Atlantic . Archived from the original on 24 April 2018 . Retrieved 24 April 2018 ."
+ul,"Wallach, Wendell (2010). Moral Machines . Oxford University Press."
+ul,"Wason, P. C. ; Shapiro, D. (1966). ""Reasoning"" . In Foss, B. M. (ed.). New horizons in psychology . Harmondsworth: Penguin. Archived from the original on 26 July 2020 . Retrieved 18 November 2019 ."
+ul,"Weng, J.; McClelland; Pentland, A.; Sporns, O.; Stockman, I.; Sur, M.; Thelen, E. (2001). ""Autonomous mental development by robots and animals"". Science . 291 (5504): 599– 600. doi : 10.1126/science.291.5504.599 . PMID 11229402 ."
+ul,"""What is 'fuzzy logic'? Are there computers that are inherently fuzzy and do not apply the usual binary logic?"" . Scientific American . 21 October 1999. Archived from the original on 6 May 2018 . Retrieved 5 May 2018 ."
+ul,"Williams, Rhiannon (28 June 2023), ""Humans may be more likely to believe disinformation generated by AI"" , MIT Technology Review , archived from the original on 16 September 2024 , retrieved 5 October 2024"
+ul,"Wirtz, Bernd W.; Weyerer, Jan C.; Geyer, Carolin (24 July 2018). ""Artificial Intelligence and the Public Sector – Applications and Challenges"". International Journal of Public Administration . 42 (7): 596– 615. doi : 10.1080/01900692.2018.1498103 ."
+ul,"Wong, Matteo (19 May 2023), ""ChatGPT Is Already Obsolete"" , The Atlantic , archived from the original on 18 September 2024 , retrieved 5 October 2024"
+ul,"Yudkowsky, E (2008), ""Artificial Intelligence as a Positive and Negative Factor in Global Risk"" (PDF) , Global Catastrophic Risks , Oxford University Press, 2008, Bibcode : 2008gcr..book..303Y , archived (PDF) from the original on 19 October 2013 , retrieved 24 September 2021"
+ul,"Hauser, Larry. ""Artificial Intelligence"" . In Fieser, James; Dowden, Bradley (eds.). Internet Encyclopedia of Philosophy . ISSN 2161-0002 . OCLC 37741658 ."
+ul,v
+ul,t
+ul,e
+ul,History timeline
+ul,Glossary
+ul,Lists Algorithms Companies Institutions Projects Software Open-source Proprietary
+ul,timeline
+ul,Algorithms
+ul,Companies
+ul,Institutions
+ul,Projects
+ul,Software Open-source Proprietary
+ul,Open-source
+ul,Proprietary
+ul,Automated reasoning
+ul,Automated planning
+ul,Constraint satisfaction
+ul,Knowledge representation
+ul,Machine learning
+ul,Parameter Hyperparameter
+ul,Loss functions
+ul,Regression Bias–variance tradeoff Double descent Overfitting
+ul,Clustering
+ul,Gradient descent SGD Quasi-Newton method Conjugate gradient method
+ul,Artificial neural network
+ul,Backpropagation
+ul,Attention
+ul,Convolution
+ul,Normalization Batchnorm
+ul,Activation Softmax Sigmoid Rectifier
+ul,Gating
+ul,Weight initialization
+ul,Regularization
+ul,Datasets Augmentation
+ul,Reinforcement learning Q-learning SARSA Imitation Policy gradient
+ul,Diffusion
+ul,Latent diffusion model
+ul,Actor-critic algorithm
+ul,Autoregression
+ul,Situated approach
+ul,Uncanny valley
+ul,Neuralese
+ul,LLM post-training
+ul,RLHF
+ul,Self-supervised learning
+ul,Reflection
+ul,Hallucination
+ul,Word embedding
+ul,Blended AI
+ul,Symbolic AI
+ul,Neuro-symbolic AI
+ul,Open-source AI Open weights
+ul,Sovereign AI
+ul,Hypothetical Recursive self-improvement Artificial general intelligence (AGI) Artificial superintelligence (ASI)
+ul,Hyperparameter
+ul,Bias–variance tradeoff
+ul,Double descent
+ul,Overfitting
+ul,SGD
+ul,Quasi-Newton method
+ul,Conjugate gradient method
+ul,Batchnorm
+ul,Softmax
+ul,Sigmoid
+ul,Rectifier
+ul,Augmentation
+ul,Q-learning
+ul,SARSA
+ul,Imitation
+ul,Policy gradient
+ul,Open weights
+ul,Recursive self-improvement
+ul,Artificial general intelligence (AGI)
+ul,Artificial superintelligence (ASI)
+ul,Adversarial machine learning
+ul,Automated theorem proving
+ul,General game playing Deep learning
+ul,Language model Large NMT Reasoning
+ul,Humanity's Last Exam
+ul,Chatbot List of chatbots
+ul,Artificial human companion
+ul,Vehicular automation Self-driving car
+ul,Lethal autonomous weapons (LAWs)
+ul,Generative AI In-context learning
+ul,Prompt engineering
+ul,RAG
+ul,Vibe coding
+ul,Weak AI
+ul,Intelligent agent
+ul,AI agent
+ul,Model Context Protocol
+ul,Agent2Agent protocol
+ul,Deep learning
+ul,Large
+ul,NMT
+ul,Reasoning
+ul,List of chatbots
+ul,Self-driving car
+ul,In-context learning
+ul,AlexNet
+ul,WaveNet
+ul,Human image synthesis
+ul,HWR
+ul,OCR
+ul,Computer vision R-CNN
+ul,Speech synthesis 15.ai ElevenLabs
+ul,Speech recognition Whisper
+ul,Facial recognition
+ul,AlphaFold
+ul,Text-to-image models Aurora DALL-E Firefly Flux GPT Image Ideogram Imagen Midjourney Recraft Stable Diffusion
+ul,Text-to-video models Dream Machine Runway Gen Hailuo AI Kling Sora Seedance Veo
+ul,Music generation Riffusion Suno Udio
+ul,World models Genie Oasis
+ul,R-CNN
+ul,15.ai
+ul,ElevenLabs
+ul,Whisper
+ul,Aurora
+ul,DALL-E
+ul,Firefly
+ul,Flux
+ul,GPT Image
+ul,Ideogram
+ul,Imagen
+ul,Midjourney
+ul,Recraft
+ul,Stable Diffusion
+ul,Dream Machine
+ul,Runway Gen
+ul,Hailuo AI
+ul,Kling
+ul,Sora
+ul,Seedance
+ul,Veo
+ul,Riffusion
+ul,Suno
+ul,Udio
+ul,Genie
+ul,Oasis
+ul,List of large language models
+ul,Project Debater
+ul,IBM Watson IBM Watsonx
+ul,IBM Watsonx
+ul,AlphaGo
+ul,AlphaZero
+ul,OpenAI Five
+ul,Self-driving car
+ul,MuZero
+ul,Action selection AutoGPT
+ul,Robot control
+ul,AutoGPT
+ul,Deductive classifiers
+ul,Expert systems
+ul,Inference engines
+ul,Knowledge-based systems
+ul,Logic programs
+ul,Procedural reasoning systems
+ul,Semantic reasoners
+ul,Rule-based systems
+ul,ACT-R
+ul,Soar
+ul,CLARION
+ul,LIDA
+ul,OpenCog
+ul,ConceptNet
+ul,Wikidata
+ul,DBpedia
+ul,YAGO
+ul,Alan Turing
+ul,Warren Sturgis McCulloch
+ul,Walter Pitts
+ul,John von Neumann
+ul,Christopher D. Manning
+ul,Claude Shannon
+ul,Shun'ichi Amari
+ul,Kunihiko Fukushima
+ul,Takeo Kanade
+ul,Marvin Minsky
+ul,John McCarthy
+ul,Nathaniel Rochester
+ul,Allen Newell
+ul,Cliff Shaw
+ul,Herbert A. Simon
+ul,Oliver Selfridge
+ul,Frank Rosenblatt
+ul,Bernard Widrow
+ul,Joseph Weizenbaum
+ul,Seymour Papert
+ul,Seppo Linnainmaa
+ul,Paul Werbos
+ul,Geoffrey Hinton
+ul,John Hopfield
+ul,Jürgen Schmidhuber
+ul,Yann LeCun
+ul,Yoshua Bengio
+ul,Lotfi A. Zadeh
+ul,Stephen Grossberg
+ul,Alex Graves
+ul,James Goodnight
+ul,Andrew Ng
+ul,Fei-Fei Li
+ul,Alex Krizhevsky
+ul,Ilya Sutskever
+ul,Oriol Vinyals
+ul,Quoc V. Le
+ul,Ian Goodfellow
+ul,Demis Hassabis
+ul,David Silver
+ul,Andrej Karpathy
+ul,Ashish Vaswani
+ul,Noam Shazeer
+ul,Aidan Gomez
+ul,John Schulman
+ul,Mustafa Suleyman
+ul,Jan Leike
+ul,Daniel Kokotajlo
+ul,François Chollet
+ul,Neural Turing machine
+ul,Differentiable neural computer
+ul,Transformer Vision transformer (ViT)
+ul,Recurrent neural network (RNN)
+ul,Long short-term memory (LSTM)
+ul,Gated recurrent unit (GRU)
+ul,Echo state network
+ul,Multilayer perceptron (MLP)
+ul,Convolutional neural network (CNN)
+ul,Residual neural network (RNN)
+ul,Highway network
+ul,Mamba
+ul,Autoencoder
+ul,Variational autoencoder (VAE)
+ul,Generative adversarial network (GAN)
+ul,Graph neural network (GNN)
+ul,Vision transformer (ViT)
+ul,AI arms race
+ul,AI Cold War Artificial intelligence industry in China
+ul,Military applications AI warfare
+ul,AI in government
+ul,AI safety ( Alignment )
+ul,AI takeover
+ul,Elections
+ul,Ethics of AI
+ul,EU AI Act
+ul,Nationalism
+ul,Precautionary principle
+ul,Regulation of AI US
+ul,Virtual politician
+ul,Propaganda
+ul,Anti-AI movement
+ul,Artificial intelligence industry in China
+ul,AI warfare
+ul,US
+ul,AI boom
+ul,AI bubble
+ul,AI data center Opposition
+ul,AI effect
+ul,AI infrastructure
+ul,AI literacy
+ul,AI slop
+ul,AI winter
+ul,Anthropomorphism
+ul,Competition
+ul,Environmental impact
+ul,Explainable AI
+ul,Generative engine optimization
+ul,In architecture
+ul,In education
+ul,In fiction
+ul,In healthcare psychosis
+ul,In hiring
+ul,In marketing
+ul,In video games
+ul,In visual art
+ul,Opposition
+ul,psychosis
+ul,Workplace impact
+ul,Category
+ul,v
+ul,t
+ul,e
+ul,A* search algorithm
+ul,Beam search
+ul,Beam stack search
+ul,Best-first search
+ul,Breadth-first search
+ul,Depth-first search
+ul,General Problem Solver
+ul,Iterative deepening A*
+ul,Iterative deepening depth-first search
+ul,Uniform-cost search
+ul,Alpha–beta pruning
+ul,Expectiminimax
+ul,Minimax
+ul,Monte Carlo tree search
+ul,SSS*
+ul,ALOPEX
+ul,Bayesian optimization
+ul,Conjugate gradient method
+ul,Gradient descent
+ul,Hill climbing
+ul,Levenberg–Marquardt algorithm
+ul,Quadratic unconstrained binary optimization
+ul,Quasi-Newton method
+ul,Simulated annealing
+ul,Stochastic gradient descent
+ul,Differential evolution
+ul,Evolutionary multimodal optimization
+ul,Genetic algorithm
+ul,Genetic programming
+ul,Ant colony optimization algorithms
+ul,Particle swarm optimization
+ul,Backward chaining
+ul,Forward chaining
+ul,Rete algorithm
+ul,DPLL algorithm
+ul,Resolution (logic)
+ul,WalkSAT
+ul,Baum–Welch algorithm
+ul,Belief propagation
+ul,Expectation–maximization algorithm
+ul,Forward–backward algorithm
+ul,Kalman filter
+ul,Markov chain Monte Carlo (MCMC)
+ul,Viterbi algorithm
+ul,A*
+ul,D*
+ul,Dijkstra's algorithm
+ul,Theta*
+ul,Bug algorithm
+ul,Dynamic window approach
+ul,Graphplan
+ul,Probabilistic roadmap
+ul,Rapidly-exploring random tree
+ul,Vector Field Histogram
+ul,AdaBoost
+ul,Bootstrap aggregating
+ul,BrownBoost
+ul,Gradient boosting
+ul,LogitBoost
+ul,LPBoost
+ul,Random forest
+ul,Randomized weighted majority algorithm
+ul,Weighted majority algorithm
+ul,Alternating decision tree
+ul,C4.5 algorithm
+ul,CN2 algorithm
+ul,Decision tree learning
+ul,Dominance-based rough set approach
+ul,Genetic Algorithm for Rule Set Production
+ul,ID3 algorithm
+ul,k -nearest neighbors algorithm
+ul,Logic learning machine
+ul,Logistic regression
+ul,Naive Bayes classifier
+ul,Relevance vector machine
+ul,RIPPER
+ul,Structured kNN
+ul,Support vector machine
+ul,Winnow algorithm
+ul,DBSCAN
+ul,Hierarchical clustering
+ul,k-means++
+ul,k-means clustering
+ul,k-medoids
+ul,Linde–Buzo–Gray algorithm
+ul,Lloyd's algorithm
+ul,OPTICS
+ul,Apriori algorithm
+ul,Eclat algorithm
+ul,FP-growth algorithm
+ul,Diffusion map
+ul,FastICA
+ul,Kernel principal component analysis
+ul,Manifold alignment
+ul,Minimum redundancy feature selection
+ul,Non-negative matrix factorization
+ul,Principal component analysis
+ul,Sparse PCA
+ul,T-distributed stochastic neighbor embedding
+ul,Almeida–Pineda recurrent backpropagation
+ul,Backpropagation
+ul,GeneRec
+ul,Generalized Hebbian algorithm
+ul,Growing self-organizing map
+ul,Learning vector quantization
+ul,Leabra
+ul,Perceptron
+ul,Quickprop
+ul,Rprop
+ul,Self-organizing map
+ul,Wake-sleep algorithm
+ul,Actor-critic algorithm
+ul,Constructing skill trees
+ul,Error-driven learning
+ul,Policy gradient method
+ul,Prefrontal cortex basal ganglia working memory
+ul,Proximal policy optimization
+ul,PVLV
+ul,Q-learning
+ul,Skill chaining
+ul,State–action–reward–state–action
+ul,Temporal difference learning
+ul,PagedAttention
+ul,vAttention
+ul,Dynamic time warping
+ul,IDistance
+ul,Local outlier factor
+ul,Byte-pair encoding
+ul,Cocke–Younger–Kasami algorithm
+ul,Earley parser
+ul,Inside-outside algorithm
+ul,Canny edge detector
+ul,GrabCut
+ul,RANSAC
+ul,Scale-invariant feature transform
+ul,AlphaGo
+ul,AlphaGo Zero
+ul,AlphaZero
+ul,MuZero
+ul,TD-Gammon
+ul,Glossary of artificial intelligence
+ul,List of algorithms
+ul,List of algorithms for automated planning
+ul,List of artificial intelligence journals
+ul,List of machine learning algorithms
+ul,List of quantum algorithms
+ul,Lists of open-source artificial intelligence software
+ul,Motion planning
+ul,Outline of algorithms
+ul,Outline of artificial intelligence
+ul,Satplan
+ul,AlphaDev
+ul,AlphaEvolve
+ul,AlphaTensor
+ul,Algorithm engineering
+ul,v
+ul,t
+ul,e
+ul,Artificial intelligence
+ul,Circumscription
+ul,Dartmouth workshop
+ul,Frame problem
+ul,Garbage collection
+ul,Lisp
+ul,ALGOL 60
+ul,McCarthy evaluation
+ul,McCarthy Formalism
+ul,McCarthy 91 function
+ul,Situation calculus
+ul,Space fountain
+ul,v
+ul,t
+ul,e
+ul,G. E. M. Anscombe
+ul,Aristotle
+ul,Armstrong
+ul,Thomas Aquinas
+ul,J. L. Austin
+ul,Alexander Bain
+ul,Henri Bergson
+ul,George Berkeley
+ul,Ned Block
+ul,Franz Brentano
+ul,C. D. Broad
+ul,Tyler Burge
+ul,David Chalmers
+ul,Patricia Churchland
+ul,Paul Churchland
+ul,Andy Clark
+ul,Donald Davidson
+ul,Daniel Dennett
+ul,René Descartes
+ul,Dharmakirti
+ul,Fred Dretske
+ul,Fodor
+ul,Goldman
+ul,Martin Heidegger
+ul,David Hume
+ul,Edmund Husserl
+ul,Frank Cameron Jackson
+ul,William James
+ul,Immanuel Kant
+ul,Gottfried Wilhelm Leibniz
+ul,David Lewis
+ul,John Locke
+ul,Maurice Merleau-Ponty
+ul,Marvin Minsky
+ul,Thomas Nagel
+ul,Alva Noë
+ul,Derek Parfit
+ul,Plato
+ul,Hilary Putnam
+ul,Richard Rorty
+ul,Gilbert Ryle
+ul,John Searle
+ul,Wilfrid Sellars
+ul,Baruch Spinoza
+ul,Alan Turing
+ul,Michael Tye
+ul,Vasubandhu
+ul,Ludwig Wittgenstein
+ul,Stephen Yablo
+ul,Zhuangzi
+ul,more...
+ul,Behaviorism
+ul,Biological naturalism
+ul,Dualism
+ul,Eliminative materialism
+ul,Emergent materialism
+ul,Epiphenomenalism
+ul,Functionalism
+ul,Interactionism
+ul,Naïve realism Neurophenomenology
+ul,Neutral monism
+ul,New mysterianism
+ul,Nondualism
+ul,Occasionalism
+ul,Panpsychism
+ul,Parallelism
+ul,Phenomenalism
+ul,Phenomenology
+ul,Physicalism Type physicalism
+ul,Property dualism
+ul,Representational
+ul,Solipsism
+ul,Substance dualism
+ul,Neurophenomenology
+ul,Type physicalism
+ul,Abstract and concrete
+ul,Animal machine
+ul,Chinese room
+ul,Cognition
+ul,Cognitive closure
+ul,Concept
+ul,Consciousness
+ul,Creativity
+ul,Hard problem of consciousness
+ul,Hypostatic abstraction
+ul,Idea
+ul,Identity
+ul,Intelligence Artificial Human
+ul,Intentionality
+ul,Introspection
+ul,Intuition
+ul,Language of thought
+ul,Mental event
+ul,Mental image
+ul,Mental processes
+ul,Mental representation
+ul,Mental state
+ul,Mind
+ul,Mind–body problem
+ul,Pain
+ul,Philosophical zombie
+ul,Problem of other minds
+ul,Propositional attitude
+ul,Qualia
+ul,Tabula rasa
+ul,Understanding
+ul,Artificial
+ul,Human
+ul,Metaphysics
+ul,Philosophy of artificial intelligence / information / perception / self
+ul,Category
+ul,Philosophers category
+ul,Project
+ul,Task Force
+ul,v
+ul,t
+ul,e
+ul,Analysis
+ul,Analytic–synthetic distinction
+ul,A priori and a posteriori
+ul,Causality Mill's methods
+ul,Commensurability
+ul,Consilience
+ul,Construct
+ul,Correlation Function
+ul,Creative synthesis
+ul,Demarcation problem
+ul,Empirical evidence
+ul,Experiment Design Thought
+ul,Explanatory power
+ul,Fact
+ul,Falsifiability
+ul,Feminist method
+ul,Functional contextualism
+ul,Hypothesis Alternative Null
+ul,Ignoramus et ignorabimus
+ul,Inductive reasoning
+ul,Intertheoretic reduction
+ul,Inquiry
+ul,Measurement
+ul,Nature
+ul,Objectivity
+ul,Observation
+ul,Paradigm
+ul,Problem of induction
+ul,Research
+ul,Scientific evidence Evidence-based practice
+ul,Scientific law
+ul,Scientific method
+ul,Scientific pluralism
+ul,Scientific Revolution
+ul,Testability
+ul,Theory Choice Ladenness Scientific
+ul,Underdetermination
+ul,Unity of science
+ul,Variable Control Dependent and independent
+ul,Mill's methods
+ul,Function
+ul,Design
+ul,Thought
+ul,Alternative
+ul,Null
+ul,Evidence-based practice
+ul,Choice
+ul,Ladenness
+ul,Scientific
+ul,Control
+ul,Dependent and independent
+ul,Coherentism
+ul,Confirmation holism
+ul,Constructive empiricism
+ul,Constructive realism
+ul,Constructivist epistemology
+ul,Contextualism
+ul,Conventionalism
+ul,Deductive-nomological model
+ul,Epistemological anarchism
+ul,Evolutionism
+ul,Fallibilism
+ul,Foundationalism
+ul,Hypothetico-deductive model
+ul,Inductionism
+ul,Instrumentalism
+ul,Model-dependent realism
+ul,Naturalism
+ul,Physicalism
+ul,Positivism — reductionism — determinism
+ul,Pragmatism
+ul,Rationalism vs. empiricism
+ul,The received view vs. the semantic view of theories
+ul,Scientific essentialism
+ul,Scientific formalism
+ul,Scientific realism vs. anti-realism
+ul,Scientific skepticism
+ul,Scientism
+ul,Structuralism
+ul,Uniformitarianism
+ul,Verificationism
+ul,Vitalism
+ul,Biology
+ul,Chemistry
+ul,Physics Space and time
+ul,Social science Archaeology Economics Geography History Linguistics Psychology
+ul,Space and time
+ul,Archaeology
+ul,Economics
+ul,Geography
+ul,History
+ul,Linguistics
+ul,Psychology
+ul,Criticism of science
+ul,Descriptive science
+ul,Epistemology
+ul,Exact sciences
+ul,Faith and rationality
+ul,Hard and soft science
+ul,History and philosophy of science
+ul,Non-science Pseudoscience
+ul,Normative science
+ul,Protoscience
+ul,Questionable cause
+ul,Relationship between religion and science
+ul,Rhetoric of science
+ul,Science studies
+ul,Sociology of scientific ignorance
+ul,Sociology of scientific knowledge
+ul,Pseudoscience
+ul,Roger Bacon
+ul,Francis Bacon
+ul,Galileo Galilei
+ul,Isaac Newton
+ul,David Hume
+ul,Richard Boyd
+ul,C. D. Broad
+ul,Mario Bunge
+ul,Rudolf Carnap
+ul,Auguste Comte
+ul,Pierre Duhem
+ul,Paul Feyerabend
+ul,Michael Friedman
+ul,Clark Glymour
+ul,Ian Hacking
+ul,Carl Gustav Hempel
+ul,Thomas Kuhn
+ul,Imre Lakatos
+ul,Larry Laudan
+ul,Peter Lipton
+ul,Jacques Maritain
+ul,Otto Neurath
+ul,Karl Pearson
+ul,Charles Sanders Peirce
+ul,Henri Poincaré
+ul,Michael Polanyi
+ul,Karl Popper
+ul,Stathis Psillos
+ul,W. V. O. Quine
+ul,Hans Reichenbach
+ul,Bertrand Russell
+ul,Bas van Fraassen
+ul,Alfred North Whitehead
+ul,Wilhelm Windelband
+ul,John Worrall
+ul,Category
+ul,v
+ul,t
+ul,e
+ul,Evolutionary algorithm
+ul,Evolutionary data mining
+ul,Evolutionary multimodal optimization
+ul,Human-based evolutionary computation
+ul,Interactive evolutionary computation
+ul,Cellular evolutionary algorithm
+ul,Covariance Matrix Adaptation Evolution Strategy (CMA-ES)
+ul,Cultural algorithm
+ul,Differential evolution
+ul,Evolutionary programming
+ul,Genetic algorithm
+ul,Genetic programming
+ul,Gene expression programming
+ul,Evolution strategy
+ul,Natural evolution strategy
+ul,Neuroevolution
+ul,Learning classifier system
+ul,Swarm intelligence
+ul,Ant colony optimization
+ul,Bees algorithm
+ul,Cuckoo search
+ul,Particle swarm optimization
+ul,Bacterial Colony Optimization
+ul,Firefly algorithm
+ul,Harmony search
+ul,Gaussian adaptation
+ul,Memetic algorithm
+ul,Artificial development
+ul,Artificial intelligence
+ul,Artificial life
+ul,Digital organism
+ul,Evolutionary robotics
+ul,Fitness function
+ul,Fitness landscape
+ul,Fitness approximation
+ul,Genetic operators
+ul,Interactive evolutionary computation
+ul,No free lunch in search and optimization
+ul,Machine learning
+ul,Mating pool
+ul,Premature convergence
+ul,Program synthesis
+ul,ACM
+ul,IEEE
+ul,ACM SIGEVO
+ul,IEEE CIS
+ul,CEC
+ul,GECCO
+ul,PPSN
+ul,EvoStar
+ul,FOGA
+ul,Evolutionary Computation (journal)
+ul,IEEE Trans Evol Comput
+ul,ACM Trans Evol Learning Optim
+ul,v
+ul,t
+ul,e
+ul,Printed circuit board
+ul,Peripheral
+ul,Integrated circuit
+ul,Very-large-scale integration
+ul,System on a chip (SoC)
+ul,Green computing
+ul,Electronic design automation
+ul,Hardware acceleration
+ul,Processor
+ul,Computer memory
+ul,Logic gate
+ul,Size – Form
+ul,Computer engineering
+ul,Cloud computing
+ul,Edge computing
+ul,Serverless computing
+ul,Computer architecture Microarchitecture Systems architecture
+ul,Computational complexity
+ul,Dependability
+ul,Embedded system
+ul,Input/output
+ul,Real-time computing
+ul,Cyber-physical system
+ul,Fault tolerance
+ul,Wireless sensor network
+ul,Microarchitecture
+ul,Systems architecture
+ul,Internet
+ul,Network architecture
+ul,Network protocol
+ul,Network components
+ul,Software-defined networking
+ul,Network scheduler
+ul,Network performance evaluation
+ul,Network service
+ul,Software architecture
+ul,Interpreter
+ul,Middleware
+ul,Virtual machine
+ul,Operating system
+ul,Software quality
+ul,Programming paradigm
+ul,Programming language theory Programming language
+ul,Type theory
+ul,Compiler Compiler theory
+ul,Static program analysis
+ul,Bug Debugging
+ul,Domain-specific language
+ul,Modeling language
+ul,Lean (proof assistant)
+ul,Software framework
+ul,Integrated development environment
+ul,Software configuration management
+ul,Software library
+ul,Software repository
+ul,Programming language
+ul,Compiler theory
+ul,Debugging
+ul,Control flow
+ul,Computer programming
+ul,Software development process
+ul,Requirements analysis
+ul,Software design
+ul,Software construction
+ul,Software deployment
+ul,Software engineering Software verification Software testing
+ul,Software maintenance
+ul,Programming team
+ul,Open source model
+ul,Reverse engineering
+ul,Software verification
+ul,Software testing
+ul,Model of computation Stochastic
+ul,Cellular automata
+ul,Formal language
+ul,Automata theory
+ul,Computability theory
+ul,Computational complexity theory
+ul,Logic in computer science Computational logic
+ul,Semantics Formal semantics
+ul,Automated theorem proving
+ul,Stochastic
+ul,Computational logic
+ul,Formal semantics
+ul,Algorithm design
+ul,Analysis of algorithms
+ul,Algorithmic efficiency
+ul,Randomized algorithm
+ul,Approximation algorithm
+ul,Graph algorithm
+ul,Combinatorial optimization
+ul,Computational geometry
+ul,Data structure
+ul,Algebra Linear algebra Boolean algebra Quaternion algebra Computer algebra
+ul,Category theory
+ul,Discrete mathematics Graph theory
+ul,Game theory
+ul,Mathematical logic
+ul,Number theory
+ul,Probability theory
+ul,Stochastic process Stochastic differential equations
+ul,Statistics
+ul,Mathematical software
+ul,Information theory
+ul,Information geometry
+ul,Coding theory
+ul,Mathematical analysis Multivariate analysis Partial differential equations
+ul,Numerical analysis
+ul,Theoretical computer science Computational problem Computational complexity theory
+ul,Linear algebra
+ul,Boolean algebra
+ul,Quaternion algebra
+ul,Computer algebra
+ul,Graph theory
+ul,Stochastic differential equations
+ul,Multivariate analysis
+ul,Partial differential equations
+ul,Computational problem
+ul,Computational complexity theory
+ul,Information technology
+ul,Data science Big data
+ul,Database Database management Database theory Relational database NoSQL Distributed database
+ul,Information storage
+ul,Data compression
+ul,Enterprise information
+ul,Social information
+ul,Geographic information
+ul,Decision support
+ul,Process control
+ul,Multimedia information
+ul,Data mining
+ul,Digital library
+ul,Computing platform
+ul,Digital marketing
+ul,World Wide Web
+ul,Information retrieval
+ul,Big data
+ul,Database management
+ul,Database theory
+ul,Relational database
+ul,NoSQL
+ul,Distributed database
+ul,Cryptography
+ul,Formal methods
+ul,Formal verification
+ul,Access control
+ul,Malware
+ul,Security hacker
+ul,Security services
+ul,Intrusion detection system
+ul,Hardware security
+ul,Network security
+ul,Information security
+ul,Application security
+ul,Accessibility
+ul,Extended reality augmented virtual
+ul,Mixed reality
+ul,Human–computer interaction
+ul,Interaction design
+ul,Mobile computing
+ul,Social computing
+ul,Ubiquitous computing
+ul,Visualization (graphics) Information visualization
+ul,augmented
+ul,virtual
+ul,Information visualization
+ul,Concurrent computing
+ul,Parallel computing
+ul,Distributed computing
+ul,Petri net
+ul,Multithreading
+ul,Multiprocessing
+ul,Computational learning theory
+ul,Computational intelligence
+ul,Automated reasoning
+ul,Self-improving artificial intelligence Artificial General Intelligence
+ul,Natural language processing
+ul,Large language model
+ul,Knowledge representation and reasoning
+ul,Computer vision
+ul,Pattern recognition
+ul,Automated planning and scheduling
+ul,Search methodology
+ul,Control method
+ul,Soft computing
+ul,Evolutionary computation
+ul,Swarm intelligence
+ul,Robotics
+ul,Philosophy of
+ul,Distributed
+ul,Artificial General Intelligence
+ul,Supervised
+ul,Unsupervised
+ul,Reinforcement
+ul,Multi-task
+ul,Transfer learning
+ul,Federated learning
+ul,Neural networks Biologically-inspired computing
+ul,Cross-validation
+ul,Biologically-inspired computing
+ul,2D computer graphics
+ul,Animation
+ul,Rendering
+ul,Photograph manipulation
+ul,Image processing
+ul,Speech recognition
+ul,Speech synthesis
+ul,Graphics processing unit
+ul,Image compression
+ul,Solid modeling
+ul,Quantum computing Quantum information science
+ul,Neuromorphic computing
+ul,E-commerce
+ul,Enterprise software
+ul,Computational mathematics
+ul,Computational physics
+ul,Computational chemistry
+ul,Computational biology Bioinformatics
+ul,Computational social science
+ul,Computational engineering
+ul,Computational linguistics
+ul,Computational finance
+ul,Computational medicine
+ul,Medical informatics
+ul,Neuroinformatics
+ul,Computational neuroscience
+ul,Differentiable computing
+ul,Computational healthcare
+ul,Digital art
+ul,Electronic publishing
+ul,Cyberwarfare
+ul,Electronic voting
+ul,Video games
+ul,Word processing
+ul,Operations research
+ul,Educational technology Gamification
+ul,Document management
+ul,Quantum information science
+ul,Bioinformatics
+ul,Gamification
+ul,Outline
+ul,Glossaries
+ul,Unsolved problems
+ul,Category
+ul,v
+ul,t
+ul,e
+ul,Ambient intelligence Internet of things
+ul,Artificial intelligence Applications of artificial intelligence Machine translation Machine vision Mobile translation Progress in artificial intelligence Semantic Web Speech recognition
+ul,Atomtronics
+ul,Carbon nanotube field-effect transistor
+ul,Cybermethodology
+ul,Extended reality augmented virtual
+ul,Fourth-generation optical discs 3D optical data storage Holographic data storage
+ul,GPGPU
+ul,Memory CBRAM ECRAM FRAM Millipede MRAM NRAM PRAM Racetrack memory RRAM SONOS UltraRAM
+ul,Optical computing
+ul,RFID Chipless RFID
+ul,Software-defined radio
+ul,Three-dimensional integrated circuit
+ul,Internet of things
+ul,Applications of artificial intelligence
+ul,Machine translation
+ul,Machine vision
+ul,Mobile translation
+ul,Progress in artificial intelligence
+ul,Semantic Web
+ul,Speech recognition
+ul,augmented
+ul,virtual
+ul,3D optical data storage
+ul,Holographic data storage
+ul,CBRAM
+ul,ECRAM
+ul,FRAM
+ul,Millipede
+ul,MRAM
+ul,NRAM
+ul,PRAM
+ul,Racetrack memory
+ul,RRAM
+ul,SONOS
+ul,UltraRAM
+ul,Chipless RFID
+ul,Automation
+ul,Collingridge dilemma
+ul,Differential technological development
+ul,Disruptive innovation
+ul,Ephemeralization
+ul,Ethics AI Bioethics Cyberethics Neuroethics Robot ethics
+ul,Exploratory engineering
+ul,Proactionary principle
+ul,Technological change Technological unemployment
+ul,Technological convergence
+ul,Technological evolution
+ul,Technological paradigm
+ul,Technology forecasting Accelerating change Future-oriented technology analysis Horizon scanning Moore's law Technological singularity Technology scouting
+ul,Technology in science fiction
+ul,Technology readiness level
+ul,Technology roadmap
+ul,Transhumanism
+ul,AI
+ul,Bioethics
+ul,Cyberethics
+ul,Neuroethics
+ul,Robot ethics
+ul,Technological unemployment
+ul,Accelerating change
+ul,Future-oriented technology analysis
+ul,Horizon scanning
+ul,Moore's law
+ul,Technological singularity
+ul,Technology scouting
+ul,List
+ul,v
+ul,t
+ul,e
+ul,Outline
+ul,Glossary
+ul,Index
+ul,History
+ul,Geography
+ul,Hall of Fame
+ul,Ethics
+ul,Laws
+ul,Competitions
+ul,AI competitions
+ul,Aerobot
+ul,Anthropomorphic Humanoid Android Cyborg Gynoid
+ul,Claytronics
+ul,Companion
+ul,Automaton Animatronic Audio-Animatronics
+ul,Industrial
+ul,Articulated arm
+ul,Delivery
+ul,Domestic
+ul,Educational
+ul,Entertainment
+ul,Juggling
+ul,Military
+ul,Medical
+ul,Service
+ul,Disability
+ul,Agricultural
+ul,Food service
+ul,Retail
+ul,BEAM robotics
+ul,Soft robotics
+ul,Humanoid
+ul,Android
+ul,Cyborg
+ul,Gynoid
+ul,Animatronic Audio-Animatronics
+ul,Audio-Animatronics
+ul,arm
+ul,Biorobotics
+ul,Cloud robotics
+ul,Continuum robot
+ul,Unmanned vehicle aerial ground
+ul,Mobile robot
+ul,Microbotics
+ul,Nanorobotics
+ul,Necrobotics
+ul,Robotic spacecraft Space probe
+ul,Swarm
+ul,Telerobotics
+ul,Underwater remotely-operated Robotic fish
+ul,aerial
+ul,ground
+ul,Space probe
+ul,remotely-operated
+ul,Robotic fish
+ul,Tracks
+ul,Walking Hexapod
+ul,Climbing
+ul,Electric unicycle
+ul,Robotic fins
+ul,Hexapod
+ul,Robotic arm
+ul,End effector
+ul,Robotic hand
+ul,Actuator
+ul,Manipulator
+ul,Motion planning
+ul,Simultaneous localization and mapping
+ul,Visual odometry
+ul,Vision-guided robot systems
+ul,Reinforcement learning
+ul,Vision-language-action model
+ul,Artificial neural network
+ul,Evolutionary
+ul,Kits
+ul,Simulator
+ul,Suite
+ul,Open-source
+ul,Software
+ul,Adaptable
+ul,Developmental
+ul,Human–robot interaction
+ul,Paradigms
+ul,Perceptual
+ul,Situated
+ul,Ubiquitous
+ul,ABB
+ul,Amazon Robotics
+ul,Anybots
+ul,Barrett Technology
+ul,Boston Dynamics
+ul,Daxbot
+ul,Doosan Robotics
+ul,Energid Technologies
+ul,FarmWise
+ul,FANUC
+ul,Figure AI
+ul,Foster-Miller
+ul,Fourier
+ul,Harvest Automation
+ul,HD Hyundai Robotics
+ul,Honeybee Robotics
+ul,Intuitive Surgical
+ul,IRobot
+ul,KUKA
+ul,Rainbow Robotics
+ul,Robomow
+ul,Starship Technologies
+ul,Stäubli
+ul,Symbotic
+ul,Universal Robotics
+ul,Wolf Robotics
+ul,Waymo
+ul,Zoox
+ul,Yaskawa
+ul,Agility Robotics
+ul,Unitree Robotics
+ul,1X Technologies
+ul,AgiBot
+ul,Deep Robotics
+ul,Engine AI
+ul,Roborock
+ul,UBtech Robotics
+ul,Neura Robotics
+ul,Fastbrick Robotics
+ul,Universal Robots
+ul,White Box Robotics
+ul,Tesla inc.
+ul,Welltec
+ul,KUKA
+ul,Critique of work
+ul,Powered exoskeleton
+ul,Workplace robotics safety Robotic tech vest
+ul,Technological unemployment
+ul,Terrainability
+ul,Fictional robots
+ul,List of roboticists
+ul,List of robotics companies
+ul,List of robotics laboratories
+ul,List of robotics occupations
+ul,List of robotics software
+ul,List of robots
+ul,Moravec's paradox
+ul,Artificial general intelligence
+ul,Robotic tech vest
+ul,Category
+ul,Outline
+ul,v
+ul,t
+ul,e
+ul,AGI
+ul,AI alignment
+ul,AI boom
+ul,AI capability control
+ul,AI safety
+ul,AI successionism
+ul,AI takeover
+ul,Anti-AI movement
+ul,Deceptive alignment
+ul,Effective accelerationism
+ul,Ethics of artificial intelligence
+ul,Friendly artificial intelligence
+ul,Instrumental convergence
+ul,Intelligence explosion
+ul,Longtermism
+ul,Machine ethics
+ul,Suffering risks
+ul,Superintelligence
+ul,Technological singularity
+ul,Vulnerable world hypothesis
+ul,AI Futures Project
+ul,Alignment Research Center
+ul,Anthropic
+ul,Center for AI Safety
+ul,Center for Applied Rationality
+ul,Center for Human-Compatible Artificial Intelligence
+ul,Centre for the Study of Existential Risk
+ul,Future of Humanity Institute
+ul,Future of Life Institute
+ul,Google DeepMind Google AI
+ul,Institute for Ethics and Emerging Technologies
+ul,Leverhulme Centre for the Future of Intelligence
+ul,Machine Intelligence Research Institute
+ul,Meta AI
+ul,METR
+ul,OpenAI
+ul,PauseAI
+ul,Safe Superintelligence
+ul,Stop AI
+ul,Google AI
+ul,Scott Alexander
+ul,Sam Altman
+ul,Dario Amodei
+ul,Yoshua Bengio
+ul,Nick Bostrom
+ul,Paul Christiano
+ul,Jacob Coxon
+ul,Eric Drexler
+ul,Owain Evans
+ul,Sam Harris
+ul,Stephen Hawking
+ul,Dan Hendrycks
+ul,Geoffrey Hinton
+ul,Bill Joy
+ul,Daniel Kokotajlo
+ul,Shane Legg
+ul,Jan Leike
+ul,Pope Leo XIV
+ul,Elon Musk
+ul,Steve Omohundro
+ul,Toby Ord
+ul,Huw Price
+ul,Martin Rees
+ul,Stuart J. Russell
+ul,Nate Soares
+ul,Ilya Sutskever
+ul,Jaan Tallinn
+ul,Max Tegmark
+ul,Alan Turing
+ul,Frank Wilczek
+ul,Roman Yampolskiy
+ul,Eliezer Yudkowsky
+ul,Ted Kaczynski
+ul,Do You Trust This Computer?
+ul,Human Compatible
+ul,"If Anyone Builds It, Everyone Dies"
+ul,Our Final Invention
+ul,"Superintelligence: Paths, Dangers, Strategies"
+ul,The Precipice: Existential Risk and the Future of Humanity
+ul,Magnifica humanitas
+ul,Artificial Intelligence Act
+ul,Open letter on artificial intelligence
+ul,Regulation of artificial intelligence US
+ul,Statement on AI Risk
+ul,US
+ul,v
+ul,t
+ul,e
+ul,List of LLMs
+ul,AI Companies
+ul,Benchmarks
+ul,List of chatbots
+ul,Foundation model
+ul,Generative AI
+ul,Language model
+ul,NLP
+ul,NLG
+ul,Computational linguistics
+ul,Foundation model
+ul,Small language model
+ul,Reasoning model
+ul,Generative pre-trained transformer
+ul,Transformer Attention KV cache
+ul,Context window
+ul,Tokenization
+ul,Word embedding
+ul,Parameter
+ul,Hyperparameter
+ul,Autoregression
+ul,Mixture of experts (MoE)
+ul,Inference
+ul,Model compression Knowledge distillation
+ul,Positional encoding
+ul,Speculative decoding
+ul,PagedAttention
+ul,Neural scaling law
+ul,Multimodality
+ul,Open weights
+ul,Attention
+ul,KV cache
+ul,Knowledge distillation
+ul,Self-supervised learning
+ul,Supervised learning
+ul,Fine-tuning Instruction tuning
+ul,RLHF
+ul,Constitutional AI
+ul,AI alignment
+ul,AI safety
+ul,Mechanistic interpretability
+ul,Prompt engineering In-context learning Chain-of-thought prompting
+ul,RAG
+ul,Prompt injection
+ul,Adversarial machine learning
+ul,Hallucination
+ul,Stochastic parrot
+ul,Glitch token
+ul,Generative engine optimization
+ul,Instruction tuning
+ul,In-context learning
+ul,Chain-of-thought prompting
+ul,Apertus
+ul,BERT
+ul,BLOOM
+ul,Chinchilla
+ul,Claude
+ul,DBRX
+ul,DeepSeek-LLM
+ul,Gemini Gemma
+ul,GloVe
+ul,GLM
+ul,GPT
+ul,GPT-J
+ul,PanGu
+ul,Granite
+ul,Inkling
+ul,Jais
+ul,LaMDA
+ul,Laguna S
+ul,Llama
+ul,MiMo
+ul,Minerva
+ul,Mistral and Mixtral
+ul,Muse Spark Muse Glimmer
+ul,Nemotron
+ul,PaLM
+ul,Phi
+ul,Qwen
+ul,Seq2seq
+ul,T5
+ul,Vicuna
+ul,Volcano Engine
+ul,Word2vec
+ul,XLNet
+ul,Gemma
+ul,Muse Glimmer
+ul,Amazon Q
+ul,ChatGPT
+ul,Character.ai
+ul,Claude Claude Code
+ul,DeepSeek
+ul,Doubao
+ul,Ernie Bot
+ul,Fountain of Wisdom
+ul,Gemini
+ul,Grok
+ul,Kimi Kimi Code
+ul,Lumo
+ul,Microsoft Copilot
+ul,Meta AI
+ul,Perplexity AI
+ul,Sparrow
+ul,You.com
+ul,Claude Code
+ul,Kimi Code
+ul,AI agent
+ul,Intelligent agent
+ul,AutoGPT
+ul,LangChain
+ul,Manus
+ul,Model Context Protocol
+ul,Agent2Agent
+ul,OpenAI Codex
+ul,Vibe coding
+ul,Code generation
+ul,Question answering
+ul,Machine translation
+ul,Text summarization
+ul,Chatbot
+ul,Virtual assistant
+ul,PyTorch
+ul,TensorFlow
+ul,Hugging Face
+ul,llama.cpp
+ul,LM Studio
+ul,Ollama
+ul,vLLM
+ul,ONNX
+ul,OpenVINO
+ul,Vector database
+ul,ChromaDB
+ul,Deep learning software
+ul,Open-source AI software
+ul,AI data center
+ul,CUDA
+ul,GPU
+ul,High Bandwidth Memory
+ul,Neural processing unit TPU
+ul,TPU
+ul,Language model benchmark
+ul,AI agent benchmark
+ul,MMLU
+ul,Humanity's Last Exam
+ul,LMArena
+ul,LLM-as-a-Judge
+ul,Perplexity metric
+ul,GPTZero
+ul,Artificial intelligence content detection
+ul,Undetectable.ai
+ul,Data set
+ul,Text corpus
+ul,Common Crawl
+ul,The Pile
+ul,Web scraping
+ul,Synthetic data
+ul,"Training, validation, and test data sets"
+ul,AI21 Labs
+ul,Alibaba
+ul,Anthropic
+ul,Baidu
+ul,Cohere
+ul,DeepSeek
+ul,EleutherAI
+ul,Google DeepMind
+ul,Hugging Face
+ul,Meta AI
+ul,Microsoft AI
+ul,Mistral AI
+ul,MiniMax
+ul,Moonshot AI
+ul,Nvidia
+ul,OpenAI
+ul,OpenRouter
+ul,Sarvam AI
+ul,StepFun
+ul,Technology Innovation Institute
+ul,Thinking Machines Lab
+ul,xAI
+ul,Sam Altman
+ul,Dario Amodei
+ul,Yoshua Bengio
+ul,Aidan Gomez
+ul,Demis Hassabis
+ul,Geoffrey Hinton
+ul,Andrej Karpathy
+ul,Yann LeCun
+ul,Percy Liang
+ul,Liang Wenfeng
+ul,Christopher D. Manning
+ul,Arthur Mensch
+ul,Mira Murati
+ul,Alec Radford
+ul,Noam Shazeer
+ul,Ilya Sutskever
+ul,Ashish Vaswani
+ul,Andrew Ng
+ul,AI anthropomorphism
+ul,AI arms race
+ul,AI boom
+ul,AI bubble
+ul,AI-induced psychosis
+ul,AI slop
+ul,Competition
+ul,Copyright
+ul,Deaths linked to chatbots
+ul,Dependency (GAID)
+ul,Environmental impact
+ul,Regulation
+ul,Ethics
+ul,Existential risk
+ul,In education
+ul,In healthcare
+ul,Workplace impact
+ul,Category:Large language models
+ul,v
+ul,t
+ul,e
+ul,Artificial intelligence
+ul,Biological cybernetics
+ul,Biomedical cybernetics
+ul,Biorobotics
+ul,Biosemiotics
+ul,Neurocybernetics
+ul,Catastrophe theory
+ul,Computational neuroscience
+ul,Connectionism
+ul,Control theory
+ul,Conversation theory
+ul,Cybernetics in the Soviet Union
+ul,Decision theory
+ul,Emergence
+ul,Engineering cybernetics
+ul,Homeostasis
+ul,Information theory
+ul,Management cybernetics
+ul,Medical cybernetics
+ul,Second-order cybernetics
+ul,Cybersemiotics
+ul,Sociocybernetics
+ul,Synergetics
+ul,Alexander Lerner
+ul,Alexey Lyapunov
+ul,Alfred Radcliffe-Brown
+ul,Allenna Leonard
+ul,Anthony Wilden
+ul,Buckminster Fuller
+ul,Charles François
+ul,Genevieve Bell
+ul,Margaret Boden
+ul,Claude Bernard
+ul,Cliff Joslyn
+ul,Erich von Holst
+ul,Ernst von Glasersfeld
+ul,Francis Heylighen
+ul,Francisco Varela
+ul,Frederic Vester
+ul,Charles Geoffrey Vickers
+ul,Gordon Pask
+ul,Gordon S. Brown
+ul,Gregory Bateson
+ul,Heinz von Foerster
+ul,Humberto Maturana
+ul,I. A. Richards
+ul,Igor Aleksander
+ul,Jacque Fresco
+ul,Jakob von Uexküll
+ul,Jason Jixuan Hu
+ul,Jay Wright Forrester
+ul,Jennifer Wilby
+ul,John N. Warfield
+ul,Kevin Warwick
+ul,Ludwig von Bertalanffy
+ul,Maleyka Abbaszadeh
+ul,Manfred Clynes
+ul,Margaret Mead
+ul,Marian Mazur
+ul,N. Katherine Hayles
+ul,Natalia Bekhtereva
+ul,Niklas Luhmann
+ul,Norbert Wiener
+ul,Pyotr Grigorenko
+ul,Qian Xuesen
+ul,Ranulph Glanville
+ul,Robert Trappl
+ul,Sergei P. Kurdyumov
+ul,Stafford Beer
+ul,Stuart Kauffman
+ul,Stuart Umpleby
+ul,Talcott Parsons
+ul,Ulla Mitzdorf
+ul,Valentin Turchin
+ul,Valentin Braitenberg
+ul,William Ross Ashby
+ul,Walter Bradford Cannon
+ul,Walter Pitts
+ul,Warren McCulloch
+ul,William Grey Walter
+ul,v
+ul,t
+ul,e
+ul,Aerospace engineering
+ul,Agriculture
+ul,Archaeology
+ul,Architecture
+ul,Artificial intelligence
+ul,Astronomy
+ul,Biology
+ul,Botany
+ul,Calculus
+ul,Cell biology
+ul,Cellular and molecular biology 0–L M–Z
+ul,Chemistry
+ul,Civil engineering
+ul,Clinical research
+ul,Computer hardware
+ul,Computer science
+ul,Developmental and reproductive biology
+ul,Ecology
+ul,Economics
+ul,Electrical and electronics engineering
+ul,Engineering A–L M–Z
+ul,Entomology
+ul,Environmental science
+ul,Genetics and evolutionary biology
+ul,Geography A–M N–Z Arabic toponyms Hebrew toponyms West and South Asia
+ul,Geology
+ul,Ichthyology
+ul,Machine vision
+ul,Mathematics
+ul,Mechanical engineering
+ul,Medicine
+ul,Meteorology
+ul,Mycology
+ul,Nanotechnology
+ul,Ornithology
+ul,Physics
+ul,Probability and statistics
+ul,Protistology
+ul,Psychiatry
+ul,Quantum computing
+ul,Robotics
+ul,Scientific naming
+ul,Structural engineering
+ul,Virology
+ul,0–L
+ul,M–Z
+ul,A–L
+ul,M–Z
+ul,A–M
+ul,N–Z
+ul,Arabic toponyms
+ul,Hebrew toponyms
+ul,West and South Asia
+ul,Computer programming
+ul,Technology
+ul,Definitions from Wiktionary
+ul,Media from Commons
+ul,Quotations from Wikiquote
+ul,Textbooks from Wikibooks
+ul,Resources from Wikiversity
+ul,Data from Wikidata
+ul,GND
+ul,United States
+ul,France
+ul,BnF data
+ul,Japan
+ul,Czech Republic
+ul,Spain
+ul,Latvia
+ul,Poland
+ul,Israel
+ul,Yale LUX
+ul,Artificial intelligence
+ul,Computational fields of study
+ul,Computational neuroscience
+ul,Cybernetics
+ul,Data science
+ul,Formal sciences
+ul,Intelligence by type
+ul,Articles with short description
+ul,Short description is different from Wikidata
+ul,Wikipedia indefinitely semi-protected pages
+ul,Use dmy dates from October 2025
+ul,Webarchive template wayback links
+ul,CS1 German-language sources (de)
+ul,CS1 Danish-language sources (da)
+ul,Articles with excerpts
+ul,CS1 French-language sources (fr)
+ul,CS1 Japanese-language sources (ja)
+ul,CS1: long volume value
+ul,Wikipedia articles needing clarification from October 2026
+ul,All articles with specifically marked weasel-worded phrases
+ul,Articles with specifically marked weasel-worded phrases from October 2026
+ul,All Wikipedia articles needing clarification
+ul,All articles lacking reliable references
+ul,Articles lacking reliable references from October 2026
+ul,All pages needing factual verification
+ul,Wikipedia articles needing factual verification from October 2026
+ul,Pages displaying short descriptions of redirect targets via Module:Annotated link
+ul,Articles with Internet Encyclopedia of Philosophy links
+ul,Pages using Sister project links with hidden wikidata
+ul,"This page was last edited on 26 December 2026, at 03:34 (UTC) ."
+ul,Page was rendered with Parsoid .
+ul,"Text is available under the Creative Commons Attribution-ShareAlike 4.0 License ;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. , a non-profit organization."
+ul,Privacy policy
+ul,About Wikipedia
+ul,Disclaimers
+ul,Contact Wikipedia
+ul,Legal & safety contacts
+ul,Code of Conduct
+ul,Developers
+ul,Statistics
+ul,Cookie statement
+ul,Mobile view
